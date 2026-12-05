@@ -1,6 +1,8 @@
 # 🩺 MedLookUp
 
 A snappy, single-file C++ Clinical Decision Support (CDS) sidekick for spotting drug-drug interactions before they cause trouble — powered by **raylib** and **raygui**.
+> ⚠️ **Disclaimer:** MedLookUp is a personal/educational software project and is **not** intended for professional, clinical, or medical use. Always consult a qualified healthcare professional for medical advice or drug interaction decisions.
+
 
 ## 💊 What's Under the Hood
 
@@ -50,3 +52,4 @@ g++ -std=c++17 -O2 -Wall -Wextra main.cpp -lraylib -lGL -lm -lpthread -ldl -lrt 
 ## ⚖️ License
 
 This project is licensed under the [MIT License](LICENSE).
+
