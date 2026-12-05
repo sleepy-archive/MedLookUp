@@ -140,12 +140,13 @@ private:
     DrugHashNode* buckets[TABLE_BUCKETS];
     size_t memoryBytes;
 
-    // Returns a lowercase copy of `s` with all whitespace removed for case-insensitive matching.
+    // Returns a lowercase copy of `s` with all non-alphanumeric characters removed, matching PrefixTrie.
     std::string normalize(const std::string& s) const {
         std::string out;
         for (char c : s) {
-            if (!std::isspace(static_cast<unsigned char>(c)))
-                out += static_cast<char>(std::tolower(static_cast<unsigned char>(c)));
+            unsigned char uc = static_cast<unsigned char>(c);
+            if (std::isalnum(uc))
+                out += static_cast<char>(std::tolower(uc));
         }
         return out;
     }
@@ -531,20 +532,25 @@ int main() {
         Rectangle contentRec = {0, 0, 220, fCount * 32.0f};
         GuiScrollPanel(listBounds, nullptr, contentRec, &dirScroll, &view);
         BeginScissorMode(static_cast<int>(view.x), static_cast<int>(view.y), static_cast<int>(view.width), static_cast<int>(view.height));
+        bool inView = CheckCollisionPointRec(GetMousePosition(), view);
         for (int i = 0; i < fCount; ++i) {
             int id = filteredIds[i];
             float iy = view.y + dirScroll.y + i * 32.0f;
             if (iy + 30 < view.y || iy > view.y + view.height) continue;
             Rectangle row = {view.x + 2, iy, view.width - 14, 28};
-            if (id == selectedIdA || id == selectedIdB) DrawRectangleRounded(row, 0.2f, 4, softGray);
-            if (editDir && i == dirCursor) DrawRectangleRoundedLinesEx(row, 0.2f, 4, 1.5f, medBlue);
-            if (GuiButton(row, drugs[id].name.c_str())) {
+            if (!inView) GuiLock();
+            bool clicked = GuiButton(row, drugs[id].name.c_str());
+            if (!inView) GuiUnlock();
+            if (clicked) {
                 if (activeSlot == 0) {
                     selectedIdA = id; std::strncpy(inputA, drugs[id].name.c_str(), INPUT_BUF - 1); inputA[INPUT_BUF - 1] = '\0'; activeSlot = 1;
                 } else {
                     selectedIdB = id; std::strncpy(inputB, drugs[id].name.c_str(), INPUT_BUF - 1); inputB[INPUT_BUF - 1] = '\0'; activeSlot = 0;
                 }
             }
+            if (id == selectedIdA) DrawRectangleRoundedLinesEx(row, 0.2f, 4, 1.5f, medBlue);
+            else if (id == selectedIdB) DrawRectangleRoundedLinesEx(row, 0.2f, 4, 1.5f, medTeal);
+            if (editDir && i == dirCursor) DrawRectangleRoundedLinesEx(row, 0.2f, 4, 1.5f, textDark);
         }
         EndScissorMode();
         // Right panel: Medication A/B search bars, swap button, and detail cards
