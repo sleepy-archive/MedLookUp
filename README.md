@@ -1,8 +1,8 @@
-# 💊 MedLookUp
+# 🩺 MedLookUp
 
 A snappy, single-file C++ Clinical Decision Support (CDS) sidekick for spotting drug-drug interactions before they cause trouble — powered by **raylib** and **raygui**.
 
-## ✨ What's Under the Hood
+## 💊 What's Under the Hood
 
 - **Custom Data Structures** (zero bloat, pure speed):
   - `PrefixTrie` (`O(L)` alphanumeric prefix autocomplete)
@@ -18,14 +18,27 @@ A snappy, single-file C++ Clinical Decision Support (CDS) sidekick for spotting 
 
 ## 🛠️ Build & Run
 
-Grab `g++` (C++17) and `raylib`, then fire it up:
+Grab `g++` (C++17) and `raylib`, then build and run with `make`:
+
+```bash
+make
+make run
+```
+
+To clean build artifacts:
+
+```bash
+make clean
+```
+
+Or compile manually:
 
 ```bash
 g++ -std=c++17 -O2 -Wall -Wextra main.cpp -lraylib -lGL -lm -lpthread -ldl -lrt -lX11 -o MedLookUp
 ./MedLookUp
 ```
 
-## 📸 Screenshots
+## 🏥 Screenshots
 
 <p align="center">
   <img src="assets/MedLookUp_Demo_1.png" alt="MedLookUp Demo 1" width="49%" />
@@ -33,3 +46,7 @@ g++ -std=c++17 -O2 -Wall -Wextra main.cpp -lraylib -lGL -lm -lpthread -ldl -lrt 
   <br />
   <img src="assets/MedLookUp_Demo_3.png" alt="MedLookUp Demo 3" width="99%" />
 </p>
+
+## ⚖️ License
+
+This project is licensed under the [MIT License](LICENSE).
