@@ -1,0 +1,9 @@
+# Compiled binaries
+MedLookUp
+*.o
+*.out
+*.exe
+
+# IDE / OS files
+.vscode/
+.DS_Store

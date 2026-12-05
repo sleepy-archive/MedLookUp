@@ -1,0 +1,35 @@
+# 💊 MedLookUp
+
+A snappy, single-file C++ Clinical Decision Support (CDS) sidekick for spotting drug-drug interactions before they cause trouble — powered by **raylib** and **raygui**.
+
+## ✨ What's Under the Hood
+
+- **Custom Data Structures** (zero bloat, pure speed):
+  - `PrefixTrie` (`O(L)` alphanumeric prefix autocomplete)
+  - `DrugHashTable` (`O(1)` normalized drug name lookup)
+  - `InteractionHashTable` (`O(1)` symmetric pairwise interaction lookup)
+- **315 Medications & 871 Interactions**: Loaded straight from `medlookup_pharmacological_dataset.txt`.
+- **Keyboard-First Workflow** (who needs a mouse anyway?):
+  - `Tab` / `Shift+Tab`: Cycle focus between Drug Directory, Medication A, and Medication B
+  - `Up` / `Down` + `Enter`: Navigate and pick from the directory or autocomplete dropdown
+  - `Ctrl+S`: Swap Medication A and B
+  - `Ctrl+L`: Clear all inputs
+  - `Escape`: Dismiss active input/dropdown
+
+## 🛠️ Build & Run
+
+Grab `g++` (C++17) and `raylib`, then fire it up:
+
+```bash
+g++ -std=c++17 -O2 -Wall -Wextra main.cpp -lraylib -lGL -lm -lpthread -ldl -lrt -lX11 -o MedLookUp
+./MedLookUp
+```
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="assets/MedLookUp_Demo_1.png" alt="MedLookUp Demo 1" width="49%" />
+  <img src="assets/MedLookUp_Demo_2.png" alt="MedLookUp Demo 2" width="49%" />
+  <br />
+  <img src="assets/MedLookUp_Demo_3.png" alt="MedLookUp Demo 3" width="99%" />
+</p>

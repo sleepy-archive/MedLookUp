@@ -1,0 +1,1188 @@
+[DRUGS]
+0|Aspirin|NSAID / Antiplatelet|Pain relief, fever reduction, cardiovascular prophylaxis|Active peptic ulcer, bleeding disorders, children with viral illness
+1|Warfarin|Anticoagulant|Prevention and treatment of venous thrombosis and embolism|Pregnancy, active major bleeding, severe uncontrolled hypertension
+2|Ibuprofen|NSAID|Analgesic, anti-inflammatory, antipyretic|Third trimester pregnancy, severe heart failure, active GI bleeding
+3|Naproxen|NSAID|Osteoarthritis, rheumatoid arthritis, acute pain, dysmenorrhea|CABG perioperative pain, active peptic ulcer disease, severe renal impairment
+4|Diclofenac|NSAID|Musculoskeletal pain, arthritis, migraine|Ischemic heart disease, peripheral arterial disease, active GI ulcer
+5|Celecoxib|COX-2 Selective NSAID|Osteoarthritis, rheumatoid arthritis, acute pain|Sulfonamide allergy, CABG surgery, active GI bleeding
+6|Acetaminophen|Analgesic / Antipyretic|Mild-to-moderate pain, fever reduction|Severe hepatic impairment, acute liver failure
+7|Clopidogrel|Antiplatelet (P2Y12 Inhibitor)|Acute coronary syndrome, stroke prevention, peripheral artery disease|Active pathological bleeding such as peptic ulcer or intracranial hemorrhage
+8|Apixaban|Direct Oral Anticoagulant (Factor Xa)|Atrial fibrillation stroke prevention, DVT/PE treatment|Active pathological bleeding, severe hypersensitivity
+9|Rivaroxaban|Direct Oral Anticoagulant (Factor Xa)|DVT/PE prophylaxis and treatment, nonvalvular atrial fibrillation|Active major bleeding, hepatic disease associated with coagulopathy
+10|Dabigatran|Direct Thrombin Inhibitor|Stroke prevention in atrial fibrillation, DVT/PE treatment|Active pathological bleeding, mechanical prosthetic heart valves
+11|Enoxaparin|Low Molecular Weight Heparin|DVT prophylaxis, acute coronary syndrome|Active major bleeding, history of heparin-induced thrombocytopenia
+12|Lisinopril|ACE Inhibitor|Hypertension, heart failure, post-myocardial infarction|History of angioedema, pregnancy, bilateral renal artery stenosis
+13|Enalapril|ACE Inhibitor|Hypertension, symptomatic heart failure, asymptomatic LV dysfunction|Pregnancy, history of ACE-inhibitor angioedema, concomitant aliskiren in diabetes
+14|Ramipril|ACE Inhibitor|Hypertension, cardiovascular risk reduction, heart failure post-MI|Pregnancy, angioedema history, concomitant sacubitril/valsartan
+15|Losartan|Angiotensin II Receptor Blocker (ARB)|Hypertension, diabetic nephropathy, stroke risk reduction|Pregnancy, concomitant aliskiren in patients with diabetes
+16|Valsartan|Angiotensin II Receptor Blocker (ARB)|Hypertension, heart failure, post-myocardial infarction|Pregnancy, concomitant aliskiren in diabetic patients
+17|Telmisartan|Angiotensin II Receptor Blocker (ARB)|Hypertension, cardiovascular risk reduction|Pregnancy, biliary obstructive disorders, severe hepatic impairment
+18|Amlodipine|Calcium Channel Blocker (Dihydropyridine)|Hypertension, chronic stable angina, vasospastic angina|Severe aortic stenosis, cardiogenic shock
+19|Nifedipine|Calcium Channel Blocker (Dihydropyridine)|Hypertension, chronic stable angina, Raynaud phenomenon|Cardiogenic shock, acute myocardial infarction, unstable angina
+20|Diltiazem|Calcium Channel Blocker (Non-Dihydropyridine)|Hypertension, angina, atrial fibrillation rate control|Sick sinus syndrome, second- or third-degree AV block, severe hypotension
+21|Verapamil|Calcium Channel Blocker (Non-Dihydropyridine)|Hypertension, supraventricular tachycardia, angina|Severe left ventricular dysfunction, sick sinus syndrome, AV block
+22|Metoprolol|Beta-1 Selective Blocker|Hypertension, angina, heart failure, post-MI survival|Severe bradycardia, heart block greater than first degree, cardiogenic shock
+23|Atenolol|Beta-1 Selective Blocker|Hypertension, angina pectoris, acute myocardial infarction|Sinus bradycardia, cardiogenic shock, uncompensated heart failure
+24|Propranolol|Non-Selective Beta Blocker|Hypertension, migraine prophylaxis, essential tremor, performance anxiety|Bronchial asthma, severe COPD, sinus bradycardia, cardiogenic shock
+25|Carvedilol|Non-Selective Beta / Alpha-1 Blocker|Heart failure, hypertension, post-MI LV dysfunction|Bronchial asthma, decompensated heart failure, severe hepatic impairment
+26|Hydrochlorothiazide|Thiazide Diuretic|Hypertension, peripheral edema|Anuria, sulfonamide hypersensitivity
+27|Chlorthalidone|Thiazide-Like Diuretic|Hypertension, heart failure edema|Anuria, hypersensitivity to sulfonamide-derived drugs
+28|Furosemide|Loop Diuretic|Edema associated with heart failure, cirrhosis, renal disease|Anuria, severe electrolyte depletion, hepatic coma
+29|Spironolactone|Potassium-Sparing Diuretic / Aldosterone Antagonist|Heart failure, resistant hypertension, primary hyperaldosteronism|Hyperkalemia, Addison disease, severe renal impairment
+30|Atorvastatin|HMG-CoA Reductase Inhibitor (Statin)|Hyperlipidemia, primary and secondary cardiovascular prevention|Active liver disease, unexplained persistent transaminase elevations, pregnancy
+31|Simvastatin|HMG-CoA Reductase Inhibitor (Statin)|Hypercholesterolemia, coronary heart disease risk reduction|Active liver disease, strong CYP3A4 inhibitors, pregnancy, breastfeeding
+32|Rosuvastatin|HMG-CoA Reductase Inhibitor (Statin)|Hyperlipidemia, mixed dyslipidemia, atherosclerosis|Active liver disease, pregnancy, lactation
+33|Pravastatin|HMG-CoA Reductase Inhibitor (Statin)|Hyperlipidemia, primary prevention of coronary events|Active liver disease, pregnancy, breastfeeding
+34|Ezetimibe|Cholesterol Absorption Inhibitor|Primary hyperlipidemia as monotherapy or adjunct to statins|Active liver disease when combined with a statin, hypersensitivity
+35|Fenofibrate|Fibric Acid Derivative|Severe hypertriglyceridemia, primary hypercholesterolemia|Severe renal impairment, active liver disease, preexisting gallbladder disease
+36|Gemfibrozil|Fibric Acid Derivative|Hypertriglyceridemia, dyslipidemia|Severe hepatic or renal dysfunction, preexisting gallbladder disease, repaglinide use
+37|Digoxin|Cardiac Glycoside|Heart failure with reduced ejection fraction, atrial fibrillation rate control|Ventricular fibrillation, digitalis toxicity, hypersensitivity
+38|Amiodarone|Class III Antiarrhythmic|Life-threatening ventricular arrhythmias, atrial fibrillation|Cardiogenic shock, severe sinus-node dysfunction, second- or third-degree AV block
+39|Nitroglycerin|Organic Nitrate Vasodilator|Acute angina relief and prophylaxis|Concomitant PDE-5 inhibitors, severe anemia, increased intracranial pressure
+40|Isosorbide|Organic Nitrate Vasodilator|Prevention of angina pectoris|Concomitant PDE-5 inhibitors, acute circulatory failure
+41|Sildenafil|PDE-5 Inhibitor|Erectile dysfunction, pulmonary arterial hypertension|Concomitant organic nitrates or riociguat
+42|Tadalafil|PDE-5 Inhibitor|Erectile dysfunction, benign prostatic hyperplasia, pulmonary hypertension|Concomitant organic nitrates, guanylate cyclase stimulators
+43|Metformin|Biguanide Antidiabetic|Type 2 diabetes mellitus first-line glycemic control|Severe renal impairment (eGFR < 30), acute or chronic metabolic acidosis
+44|Glipizide|Sulfonylurea|Type 2 diabetes mellitus|Type 1 diabetes, diabetic ketoacidosis, severe sulfa allergy
+45|Glyburide|Sulfonylurea|Type 2 diabetes mellitus|Type 1 diabetes, diabetic ketoacidosis, concomitant bosentan
+46|Sitagliptin|DPP-4 Inhibitor|Type 2 diabetes mellitus|History of serious hypersensitivity reaction such as anaphylaxis or angioedema
+47|Empagliflozin|SGLT2 Inhibitor|Type 2 diabetes, heart failure, chronic kidney disease|Severe renal impairment requiring dialysis, diabetic ketoacidosis
+48|Dapagliflozin|SGLT2 Inhibitor|Type 2 diabetes, heart failure, chronic kidney disease|Dialysis-dependent renal failure, history of serious hypersensitivity
+49|Insulin|Peptide Hormone Antidiabetic|Type 1 diabetes mellitus, Type 2 diabetes mellitus, DKA|Hypoglycemia episodes, hypersensitivity to insulin preparations
+50|Pioglitazone|Thiazolidinedione|Type 2 diabetes mellitus|NYHA Class III or IV heart failure, active bladder cancer
+51|Levothyroxine|Thyroid Hormone|Hypothyroidism, pituitary TSH suppression|Uncorrected adrenal insufficiency, acute myocardial infarction, thyrotoxicosis
+52|Methimazole|Antithyroid Agent|Hyperthyroidism, Graves disease|First trimester pregnancy (prefer propylthiouracil), breastfeeding
+53|Prednisone|Systemic Corticosteroid|Inflammatory disorders, autoimmune disease, asthma exacerbations|Systemic fungal infections, live vaccine administration at immunosuppressive doses
+54|Dexamethasone|Systemic Corticosteroid|Severe inflammation, cerebral edema, chemotherapy-induced nausea|Systemic fungal infections, cerebral malaria
+55|Omeprazole|Proton Pump Inhibitor|GERD, peptic ulcer disease, erosive esophagitis, H. pylori eradication|Concomitant rilpivirine-containing products, PPI hypersensitivity
+56|Pantoprazole|Proton Pump Inhibitor|Erosive esophagitis, GERD, Zollinger-Ellison syndrome|Concomitant rilpivirine, known hypersensitivity to substituted benzimidazoles
+57|Esomeprazole|Proton Pump Inhibitor|GERD, NSAID-associated ulcer risk reduction, H. pylori eradication|Concomitant rilpivirine, hypersensitivity to PPIs
+58|Famotidine|H2 Receptor Antagonist|GERD, peptic ulcer disease, heartburn|Hypersensitivity to famotidine or other H2 blockers
+59|Ondansetron|5-HT3 Receptor Antagonist|Prevention of chemotherapy, radiation, and postoperative nausea/vomiting|Concomitant apomorphine, congenital long QT syndrome
+60|Metoclopramide|Dopamine D2 Antagonist / Prokinetic|Diabetic gastroparesis, refractory GERD, antiemetic|GI hemorrhage, mechanical obstruction, pheochromocytoma, epilepsy
+61|Amoxicillin|Aminopenicillin Antibiotic|Otitis media, sinusitis, pneumonia, streptococcal pharyngitis|Serious hypersensitivity to penicillins
+62|Cephalexin|First-Generation Cephalosporin|Skin and soft tissue infections, urinary tract infections, pharyngitis|Known severe allergy to cephalosporins or anaphylaxis to penicillins
+63|Azithromycin|Macrolide Antibiotic|Community-acquired pneumonia, atypical respiratory infections, chlamydia|History of cholestatic jaundice or hepatic dysfunction with prior azithromycin
+64|Clarithromycin|Macrolide Antibiotic|H. pylori eradication, respiratory tract infections, MAC prophylaxis|History of QT prolongation, concomitant ergot alkaloids, statins, or colchicine
+65|Erythromycin|Macrolide Antibiotic|Respiratory infections, gastroparesis off-label, pertussis|Concomitant terfenadine, astemizole, cisapride, pimozide, or ergotamine
+66|Ciprofloxacin|Fluoroquinolone Antibiotic|Complicated UTIs, prostatitis, anthrax, intra-abdominal infections|Concomitant tizanidine, history of fluoroquinolone-associated tendinitis
+67|Levofloxacin|Fluoroquinolone Antibiotic|Community-acquired pneumonia, complicated UTIs, acute bacterial sinusitis|Myasthenia gravis exacerbation risk, known fluoroquinolone hypersensitivity
+68|Doxycycline|Tetracycline Antibiotic|Lyme disease, atypical pneumonia, acne, malaria prophylaxis|Pregnancy, children under 8 years old, severe hepatic dysfunction
+69|Metronidazole|Nitroimidazole Antibiotic / Antiprotozoal|Anaerobic bacterial infections, trichomoniasis, giardiasis, C. difficile|First trimester pregnancy, alcohol use within 3 days, disulfiram use within 2 weeks
+70|Trimethoprim|Dihydrofolate Reductase Inhibitor|Uncomplicated urinary tract infections, Pneumocystis prophylaxis|Megaloblastic anemia due to folate deficiency, severe renal impairment
+71|Fluconazole|Triazole Antifungal|Candidiasis, cryptococcal meningitis|Concomitant quinidine, erythromycin, or pimozide due to QT prolongation
+72|Itraconazole|Triazole Antifungal|Onychomycosis, systemic fungal infections (histoplasmosis, blastomycosis)|Ventricular dysfunction, congestive heart failure, pregnancy for nail fungus
+73|Acyclovir|Nucleoside Analogue Antiviral|Herpes simplex virus, varicella-zoster, shingles|Known hypersensitivity to acyclovir or valacyclovir
+74|Sertraline|SSRI Antidepressant|Major depressive disorder, panic disorder, PTSD, OCD, social anxiety|Concomitant MAOIs, pimozide, or disulfiram (oral concentrate)
+75|Fluoxetine|SSRI Antidepressant|Major depressive disorder, OCD, bulimia nervosa, panic disorder|Concomitant MAOIs, pimozide, or thioridazine
+76|Escitalopram|SSRI Antidepressant|Major depressive disorder, generalized anxiety disorder|Concomitant MAOIs, pimozide, congenital long QT syndrome
+77|Citalopram|SSRI Antidepressant|Major depressive disorder|Concomitant MAOIs, pimozide, congenital long QT syndrome
+78|Paroxetine|SSRI Antidepressant|Major depressive disorder, panic disorder, generalized anxiety, PTSD|Concomitant MAOIs, thioridazine, pimozide, pregnancy
+79|Venlafaxine|SNRI Antidepressant|Major depressive disorder, generalized anxiety, social anxiety, panic disorder|Concomitant MAOIs within 14 days, uncontrolled narrow-angle glaucoma
+80|Duloxetine|SNRI Antidepressant|Major depressive disorder, diabetic peripheral neuropathy, fibromyalgia|Concomitant MAOIs, uncontrolled narrow-angle glaucoma, severe renal impairment
+81|Bupropion|NDRI Antidepressant / Smoking Cessation|Major depressive disorder, seasonal affective disorder, smoking cessation|Seizure disorder, bulimia or anorexia nervosa, abrupt alcohol/sedative withdrawal
+82|Trazodone|Serotonin Antagonist / Reuptake Inhibitor|Major depressive disorder, off-label insomnia|Concomitant MAOIs, recovery phase of myocardial infarction
+83|Amitriptyline|Tricyclic Antidepressant (TCA)|Major depressive disorder, neuropathic pain, migraine prophylaxis|Recent myocardial infarction, concomitant MAOIs, severe liver disease
+84|Alprazolam|Benzodiazepine|Generalized anxiety disorder, panic disorder|Acute narrow-angle glaucoma, concomitant strong CYP3A4 inhibitors
+85|Lorazepam|Benzodiazepine|Anxiety disorders, status epilepticus, preoperative sedation|Acute narrow-angle glaucoma, severe respiratory insufficiency, sleep apnea
+86|Diazepam|Benzodiazepine|Anxiety, alcohol withdrawal, muscle spasms, seizures|Myasthenia gravis, severe respiratory insufficiency, sleep apnea, narrow-angle glaucoma
+87|Zolpidem|Non-Benzodiazepine Sedative-Hypnotic|Short-term treatment of insomnia|History of complex sleep behaviors, severe hepatic impairment
+88|Quetiapine|Atypical Antipsychotic|Schizophrenia, bipolar disorder, adjunct in major depression|Hypersensitivity, elderly patients with dementia-related psychosis
+89|Risperidone|Atypical Antipsychotic|Schizophrenia, bipolar mania, autism-associated irritability|Known hypersensitivity, dementia-related psychosis in elderly
+90|Haloperidol|Typical Antipsychotic|Schizophrenia, Tourette syndrome, acute psychosis/agitation|Coma, Parkinson disease, severe CNS depression, dementia-related psychosis
+91|Lithium|Mood Stabilizer|Bipolar I disorder manic and maintenance therapy|Severe renal or cardiovascular disease, severe dehydration, sodium depletion
+92|Valproate|Anticonvulsant / Mood Stabilizer|Epilepsy, bipolar mania, migraine prophylaxis|Hepatic disease, urea cycle disorders, pregnancy (teratogenic)
+93|Carbamazepine|Anticonvulsant / Sodium Channel Blocker|Focal seizures, trigeminal neuralgia, bipolar mania|Bone marrow depression, concomitant MAOIs, HLA-B*1502 positive patients
+94|Lamotrigine|Anticonvulsant / Mood Stabilizer|Epilepsy, bipolar I maintenance therapy|Hypersensitivity to lamotrigine (risk of Stevens-Johnson syndrome)
+95|Gabapentin|Gabapentinoid Anticonvulsant|Postherpetic neuralgia, focal seizures, neuropathic pain|Hypersensitivity to gabapentin
+96|Pregabalin|Gabapentinoid Anticonvulsant|Diabetic neuropathy, fibromyalgia, postherpetic neuralgia, focal seizures|Hypersensitivity to pregabalin
+97|Tramadol|Atypical Opioid Analgesic|Moderate to moderately severe pain|Children under 12, post-tonsillectomy in children, severe respiratory depression, MAOIs
+98|Morphine|Opioid Agonist Analgesic|Severe acute and chronic pain|Significant respiratory depression, acute or severe bronchial asthma, paralytic ileus
+99|Albuterol|Short-Acting Beta-2 Agonist|Acute bronchospasm in asthma and COPD, exercise-induced bronchospasm|Severe hypersensitivity to albuterol or milk proteins (in specific dry powders)
+100|Spironolactone|Potassium-Sparing Diuretic|Heart failure, hypertension, ascites, primary hyperaldosteronism|Hyperkalemia, Addison disease, anuria
+101|Eplerenone|Aldosterone Antagonist|Heart failure post-MI, hypertension|Hyperkalemia, severe renal impairment, strong CYP3A4 inhibitors
+102|Sacubitril/Valsartan|ARNI|Chronic heart failure with reduced ejection fraction|History of angioedema, concomitant ACE inhibitor, pregnancy
+103|Digoxin|Cardiac Glycoside|Heart failure, atrial fibrillation rate control|Ventricular fibrillation, digoxin toxicity
+104|Amiodarone|Class III Antiarrhythmic|Ventricular arrhythmias, atrial fibrillation|Cardiogenic shock, severe sinus node dysfunction, second/third-degree AV block
+105|Flecainide|Class IC Antiarrhythmic|Paroxysmal atrial fibrillation, PSVT|Structural heart disease, recent MI, second/third-degree AV block
+106|Sotalol|Class III Antiarrhythmic / Beta Blocker|Atrial fibrillation, ventricular arrhythmias|Baseline QT > 450 ms, severe bradycardia, decompensated heart failure
+107|Hydralazine|Direct Vasodilator|Hypertension, heart failure with reduced ejection fraction|Coronary artery disease, mitral valvular rheumatic heart disease
+108|Isosorbide Mononitrate|Organic Nitrate|Angina pectoris prophylaxis|Concomitant PDE5 inhibitors, riociguat, severe hypotension
+109|Nitroglycerin|Organic Nitrate|Acute angina pectoris, acute coronary syndrome|Concomitant PDE5 inhibitors, severe anemia, increased intracranial pressure
+110|Atorvastatin|HMG-CoA Reductase Inhibitor (Statin)|Hyperlipidemia, cardiovascular risk reduction|Active liver disease, pregnancy, lactation
+111|Rosuvastatin|HMG-CoA Reductase Inhibitor (Statin)|Hyperlipidemia, primary/secondary ASCVD prevention|Active liver disease, pregnancy, severe unexplained transaminase elevation
+112|Simvastatin|HMG-CoA Reductase Inhibitor (Statin)|Hyperlipidemia, cardiovascular event reduction|Active liver disease, pregnancy, strong CYP3A4 inhibitors
+113|Ezetimibe|Cholesterol Absorption Inhibitor|Primary hyperlipidemia, homozygous familial hypercholesterolemia|Active liver disease when combined with statin
+114|Fenofibrate|Fibrate|Hypertriglyceridemia, mixed dyslipidemia|Severe renal impairment, active liver disease, gallbladder disease
+115|Gemfibrozil|Fibrate|Severe hypertriglyceridemia|Concomitant simvastatin or repaglinide, severe hepatic/renal dysfunction
+116|Metformin|Biguanide|Type 2 diabetes mellitus, PCOS|eGFR < 30 mL/min, acute/chronic metabolic acidosis
+117|Glipizide|Sulfonylurea|Type 2 diabetes mellitus|Type 1 diabetes, diabetic ketoacidosis, sulfa hypersensitivity
+118|Glimepiride|Sulfonylurea|Type 2 diabetes mellitus|Type 1 diabetes, diabetic ketoacidosis
+119|Empagliflozin|SGLT2 Inhibitor|Type 2 diabetes, heart failure, chronic kidney disease|Dialysis, history of serious hypersensitivity
+120|Dapagliflozin|SGLT2 Inhibitor|Type 2 diabetes, heart failure, chronic kidney disease|Dialysis, type 1 diabetes
+121|Sitagliptin|DPP-4 Inhibitor|Type 2 diabetes mellitus|History of serious hypersensitivity, pancreatitis
+122|Semaglutide|GLP-1 Receptor Agonist|Type 2 diabetes mellitus, chronic weight management|Personal/family history of medullary thyroid carcinoma, MEN 2
+123|Insulin Glargine|Long-Acting Insulin|Type 1 and Type 2 diabetes mellitus|Hypoglycemia, hypersensitivity to insulin glargine
+124|Levothyroxine|Thyroid Hormone|Hypothyroidism, thyroid-stimulating hormone suppression|Uncorrected adrenal insufficiency, acute myocardial infarction
+125|Methimazole|Antithyroid Agent|Hyperthyroidism, Graves disease|First trimester pregnancy (prefer PTU), hypersensitivity
+126|Prednisone|Systemic Corticosteroid|Inflammatory, autoimmune, allergic conditions|Systemic fungal infections, live vaccines at immunosuppressive doses
+127|Dexamethasone|Systemic Corticosteroid|Cerebral edema, severe inflammation, nausea prophylaxis|Systemic fungal infections, cerebral malaria
+128|Alendronate|Bisphosphonate|Osteoporosis, Paget disease of bone|Esophageal abnormalities delaying emptying, inability to sit upright 30 min, hypocalcemia
+129|Allopurinol|Xanthine Oxidase Inhibitor|Gout, hyperuricemia, tumor lysis syndrome|HLA-B*5801 positive (high SJS/TEN risk), severe hypersensitivity
+130|Colchicine|Antigout / Microtubule Inhibitor|Acute gout flares, familial Mediterranean fever, pericarditis|Renal/hepatic impairment with strong CYP3A4 or P-gp inhibitors
+131|Febuxostat|Xanthine Oxidase Inhibitor|Chronic gout management|Concomitant azathioprine or mercaptopurine
+132|Omeprazole|Proton Pump Inhibitor|GERD, peptic ulcer disease, Zollinger-Ellison syndrome|Concomitant rilpivirine, hypersensitivity to PPIs
+133|Pantoprazole|Proton Pump Inhibitor|Erosive esophagitis, GERD, hypersecretory conditions|Concomitant rilpivirine, PPI hypersensitivity
+134|Famotidine|H2 Receptor Antagonist|GERD, peptic ulcer disease, heartburn|Hypersensitivity to H2 blockers
+135|Ondansetron|5-HT3 Receptor Antagonist|Nausea and vomiting (post-op, chemotherapy)|Concomitant apomorphine, congenital long QT syndrome
+136|Metoclopramide|Dopamine Antagonist / Prokinetic|Gastroparesis, refractory GERD, nausea|GI obstruction/perforation, pheochromocytoma, tardive dyskinesia
+137|Loperamide|Peripheral Opioid Agonist|Acute and chronic diarrhea|Acute dysentery with bloody stools/high fever, C. difficile colitis
+138|Albuterol|Short-Acting Beta-2 Agonist|Acute bronchospasm, exercise-induced bronchospasm|Hypersensitivity to albuterol
+139|Fluticasone|Inhaled Corticosteroid|Asthma maintenance, COPD|Primary treatment of status asthmaticus, severe milk protein allergy (DPI)
+140|Montelukast|Leukotriene Receptor Antagonist|Asthma maintenance, allergic rhinitis|Hypersensitivity; monitor for neuropsychiatric events
+141|Tiotropium|Long-Acting Muscarinic Antagonist|COPD maintenance, asthma|Hypersensitivity to tiotropium or ipratropium
+142|Cetirizine|Second-Generation Antihistamine|Allergic rhinitis, chronic urticaria|Hypersensitivity to hydroxyzine or cetirizine
+143|Diphenhydramine|First-Generation Antihistamine|Acute allergic reactions, insomnia, motion sickness|Neonates/premature infants, narrow-angle glaucoma, urinary retention
+144|Sertraline|SSRI Antidepressant|Major depressive disorder, panic disorder, OCD, PTSD|Concomitant MAOIs, pimozide, disulfiram (oral solution)
+145|Fluoxetine|SSRI Antidepressant|Major depressive disorder, OCD, bulimia, panic disorder|Concomitant MAOIs, pimozide, thioridazine
+146|Escitalopram|SSRI Antidepressant|Major depressive disorder, generalized anxiety disorder|Concomitant MAOIs, pimozide, congenital long QT syndrome
+147|Citalopram|SSRI Antidepressant|Major depressive disorder|Concomitant MAOIs, pimozide, QT prolongation > 500 ms
+148|Venlafaxine|SNRI Antidepressant|Major depressive disorder, GAD, social anxiety|Concomitant MAOIs, uncontrolled hypertension
+149|Duloxetine|SNRI Antidepressant|MDD, GAD, diabetic neuropathy, fibromyalgia|Concomitant MAOIs, uncontrolled narrow-angle glaucoma, severe renal/hepatic impairment
+150|Bupropion|NDRI Antidepressant|Major depressive disorder, smoking cessation|Seizure disorder, bulimia/anorexia nervosa, concomitant MAOIs
+151|Mirtazapine|Tetracyclic Antidepressant|Major depressive disorder, appetite stimulation|Concomitant MAOIs
+152|Trazodone|Serotonin Modulator (SARI)|Major depressive disorder, off-label insomnia|Concomitant MAOIs, recent myocardial infarction
+153|Amitriptyline|Tricyclic Antidepressant (TCA)|Neuropathic pain, migraine prophylaxis, depression|Recent MI, concomitant MAOIs, cisapride
+154|Lithium|Mood Stabilizer|Bipolar disorder (mania and maintenance)|Severe renal impairment, severe cardiovascular disease, hyponatremia
+155|Valproic Acid|Anticonvulsant / Mood Stabilizer|Epilepsy, bipolar mania, migraine prophylaxis|Hepatic disease, urea cycle disorders, pregnancy (for migraine)
+156|Lamotrigine|Anticonvulsant / Mood Stabilizer|Epilepsy, bipolar I maintenance|Hypersensitivity; rapid titration increases SJS/TEN risk
+157|Carbamazepine|Anticonvulsant (Na+ Channel Blocker)|Focal seizures, trigeminal neuralgia, bipolar disorder|Bone marrow depression, concomitant MAOIs, HLA-B*1502 positive
+158|Phenytoin|Anticonvulsant (Na+ Channel Blocker)|Tonic-clonic seizures, status epilepticus|Sinus bradycardia, SA/AV block, Adams-Stokes syndrome
+159|Levetiracetam|Anticonvulsant (SV2A Modulator)|Focal and generalized seizures|Hypersensitivity to levetiracetam
+160|Gabapentin|Gabapentinoid|Neuropathic pain, postherpetic neuralgia, focal seizures|Hypersensitivity; caution in respiratory depression
+161|Pregabalin|Gabapentinoid|Diabetic neuropathy, fibromyalgia, partial-onset seizures|Hypersensitivity; angioedema history
+162|Alprazolam|Benzodiazepine|Panic disorder, generalized anxiety disorder|Acute narrow-angle glaucoma, strong CYP3A4 inhibitors
+163|Lorazepam|Benzodiazepine|Anxiety, status epilepticus, procedural sedation|Acute narrow-angle glaucoma, severe respiratory insufficiency
+164|Diazepam|Benzodiazepine|Anxiety, muscle spasms, alcohol withdrawal, seizures|Myasthenia gravis, severe respiratory insufficiency, sleep apnea
+165|Zolpidem|Non-Benzodiazepine Hypnotic (Z-drug)|Short-term insomnia|Complex sleep behaviors history, severe hepatic impairment
+166|Quetiapine|Atypical Antipsychotic|Schizophrenia, bipolar disorder, MDD adjunct|Hypersensitivity; dementia-related psychosis boxed warning
+167|Risperidone|Atypical Antipsychotic|Schizophrenia, bipolar mania, autism irritability|Hypersensitivity; dementia-related psychosis
+168|Haloperidol|Typical Antipsychotic|Acute psychosis, Tourette syndrome, delirium|Parkinson disease, severe CNS depression, comatose states
+169|Sumatriptan|Triptan (5-HT1B/1D Agonist)|Acute migraine and cluster headache|Ischemic heart disease, uncontrolled hypertension, basilar migraine
+170|Amoxicillin|Aminopenicillin Antibiotic|Otitis media, sinusitis, community-acquired pneumonia|Penicillin hypersensitivity, infectious mononucleosis (rash risk)
+171|Amoxicillin/Clavulanate|Beta-Lactam / Beta-Lactamase Inhibitor|Sinusitis, bite wounds, complicated UTIs, pneumonia|Penicillin allergy, history of cholestatic jaundice with augmentin
+172|Azithromycin|Macrolide Antibiotic|Community-acquired pneumonia, atypical infections, STIs|History of cholestatic jaundice with azithromycin, QT prolongation
+173|Clarithromycin|Macrolide Antibiotic|H. pylori eradication, respiratory tract infections|Concomitant cisapride, pimozide, ergotamine, simvastatin/lovastatin
+174|Ciprofloxacin|Fluoroquinolone Antibiotic|Complicated UTIs, prostatitis, Pseudomonas infections|Concomitant tizanidine, myasthenia gravis
+175|Levofloxacin|Fluoroquinolone Antibiotic|Pneumonia, complicated UTIs, skin infections|Myasthenia gravis, history of tendonitis with fluoroquinolones
+176|Doxycycline|Tetracycline Antibiotic|Tick-borne illnesses, acne, atypical pneumonia|Pregnancy (tooth discoloration), children < 8 years (except anthrax/RMSF)
+177|Trimethoprim/Sulfamethoxazole|Sulfonamide / DHFR Inhibitor|UTIs, MRSA skin infections, PCP prophylaxis|Megaloblastic anemia due to folate deficiency, pregnancy at term, infants < 2 months
+178|Metronidazole|Nitroimidazole Antibiotic|Anaerobic infections, C. difficile, trichomoniasis|First trimester pregnancy, alcohol use (disulfiram reaction)
+179|Clindamycin|Lincosamide Antibiotic|Anaerobic and MRSA skin/soft tissue infections|History of C. difficile colitis or regional enteritis
+180|Vancomycin|Glycopeptide Antibiotic|MRSA bacteremia/endocarditis, oral for C. difficile|Hypersensitivity to vancomycin
+181|Fluconazole|Azole Antifungal|Candidiasis, cryptococcal meningitis|Concomitant cisapride, terfenadine, quinidine
+182|Itraconazole|Azole Antifungal|Aspergillosis, histoplasmosis, onychomycosis|Heart failure (negative inotrope), strong CYP3A4 substrates (lovastatin/simvastatin)
+183|Rifampin|Rifamycin Antimycobacterial|Tuberculosis, prosthetic joint infections|Concomitant protease inhibitors, voriconazole, jaundiced patients
+184|Acyclovir|Nucleoside Analogue Antiviral|HSV, VZV (shingles) infections|Hypersensitivity to acyclovir or valacyclovir
+185|Oseltamivir|Neuraminidase Inhibitor|Influenza A and B treatment and prophylaxis|Hypersensitivity to oseltamivir
+186|Sildenafil|PDE5 Inhibitor|Erectile dysfunction, pulmonary arterial hypertension|Concomitant organic nitrates or riociguat
+187|Tamsulosin|Alpha-1A Adrenergic Blocker|Benign prostatic hyperplasia (BPH)|Hypersensitivity; caution with strong CYP3A4 inhibitors
+188|Finasteride|5-Alpha Reductase Inhibitor|Benign prostatic hyperplasia, androgenetic alopecia|Pregnancy (teratogenic to male fetus), women, children
+189|Oxybutynin|Antimuscarinic|Overactive bladder, urge incontinence|Urinary retention, gastric retention, uncontrolled narrow-angle glaucoma
+190|Methotrexate|Antimetabolite / DMARD|Rheumatoid arthritis, psoriasis, oncology|Pregnancy, breastfeeding, severe hepatic/renal impairment, alcoholism
+191|Hydroxychloroquine|Antimalarial / DMARD|Systemic lupus erythematosus, rheumatoid arthritis|Pre-existing retinopathy, 4-aminoquinoline hypersensitivity
+192|Cyclosporine|Calcineurin Inhibitor|Organ transplant rejection prophylaxis, severe psoriasis|Uncontrolled hypertension, malignancy, concomitant bosentan
+193|Tacrolimus|Calcineurin Inhibitor|Organ transplant rejection prophylaxis|Hypersensitivity to tacrolimus or polyoxyl 60 hydrogenated castor oil
+194|Tramadol|Weak Opioid / SNRI|Moderate-to-moderately severe pain|Children < 12, post-tonsillectomy < 18, concomitant MAOIs, severe respiratory depression
+195|Oxycodone|Opioid Analgesic|Moderate-to-severe acute or chronic pain|Significant respiratory depression, acute/severe bronchial asthma, paralytic ileus
+196|Morphine|Opioid Analgesic|Severe pain, acute pulmonary edema|Respiratory depression, paralytic ileus, severe bronchial asthma
+197|Naloxone|Opioid Receptor Antagonist|Opioid overdose reversal|Hypersensitivity to naloxone
+198|Cyclobenzaprine|Centrally Acting Muscle Relaxant|Acute musculoskeletal spasm|Concomitant MAOIs, recent MI, arrhythmias, hyperthyroidism
+199|Tizanidine|Alpha-2 Adrenergic Agonist|Spasticity, acute muscle spasm|Concomitant ciprofloxacin or fluvoxamine (potent CYP1A2 inhibitors)
+200|Amoxicillin-Clavulanate|Aminopenicillin / Beta-Lactamase Inhibitor|Sinusitis, otitis media, community-acquired pneumonia, bite wounds|Penicillin hypersensitivity, history of cholestatic jaundice with amoxicillin-clavulanate
+201|Ampicillin|Aminopenicillin|Enterococcal infections, Listeria meningitis, urinary tract infections|Penicillin allergy, infectious mononucleosis
+202|Piperacillin-Tazobactam|Antipseudomonal Penicillin / Beta-Lactamase Inhibitor|Nosocomial pneumonia, intra-abdominal infections, febrile neutropenia|Penicillin or beta-lactamase inhibitor hypersensitivity
+203|Cefazolin|First-Generation Cephalosporin|Surgical prophylaxis, MSSA bacteremia, skin infections|Cephalosporin hypersensitivity
+204|Cefuroxime|Second-Generation Cephalosporin|Respiratory tract infections, Lyme disease, gonorrhea|Cephalosporin allergy
+205|Cefdinir|Third-Generation Cephalosporin|Acute otitis media, sinusitis, community-acquired pneumonia|Cephalosporin hypersensitivity
+206|Cefepime|Fourth-Generation Cephalosporin|Febrile neutropenia, hospital-acquired pneumonia, Pseudomonas infections|Cephalosporin or severe beta-lactam allergy
+207|Meropenem|Carbapenem|Complicated intra-abdominal infections, bacterial meningitis, ESBL infections|Carbapenem hypersensitivity, anaphylaxis to beta-lactams
+208|Ertapenem|Carbapenem|Complicated intra-abdominal infections, diabetic foot infections, community-acquired pneumonia|Carbapenem hypersensitivity, lidocaine allergy (IM diluent)
+209|Minocycline|Tetracycline Antibiotic|Acne vulgaris, rosacea, MRSA skin infections|Pregnancy, children < 8 years, tetracycline hypersensitivity
+210|Moxifloxacin|Fluoroquinolone|Community-acquired pneumonia, acute bacterial sinusitis, intra-abdominal infections|QT prolongation, myasthenia gravis, fluoroquinolone hypersensitivity
+211|Trimethoprim-Sulfamethoxazole|Sulfonamide / Dihydrofolate Reductase Inhibitor|UTI, Pneumocystis jirovecii pneumonia, MRSA skin infections|Megaloblastic anemia due to folate deficiency, pregnancy at term, infants < 2 months
+212|Nitrofurantoin|Urinary Anti-infective|Uncomplicated acute cystitis, UTI prophylaxis|CrCl < 30 mL/min, anuria, pregnancy at term (38-42 weeks)
+213|Fosfomycin|Phosphonic Acid Antibiotic|Uncomplicated urinary tract infection|Fosfomycin hypersensitivity
+214|Linezolid|Oxazolidinone Antibiotic|VRE infections, MRSA pneumonia, complicated skin infections|Concomitant MAOIs or within 14 days, uncontrolled hypertension
+215|Daptomycin|Lipopeptide Antibiotic|MRSA bacteremia, right-sided endocarditis, complicated skin infections|Daptomycin hypersensitivity (not for pneumonia due to surfactant inactivation)
+216|Isoniazid|Antimycobacterial|Active and latent tuberculosis treatment|Acute liver disease, history of isoniazid-associated hepatitis
+217|Ethambutol|Antimycobacterial|Tuberculosis combination therapy, MAC infection|Optic neuritis, inability to appreciate red-green color discrimination
+218|Pyrazinamide|Antimycobacterial|Active tuberculosis (intensive phase)|Severe hepatic damage, acute gout
+219|Voriconazole|Azole Antifungal|Invasive aspergillosis, candidemia in non-neutropenic patients|Concomitant rifampin, carbamazepine, phenobarbital, or sirolimus
+220|Terbinafine|Allylamine Antifungal|Onychomycosis, tinea corporis, tinea pedis|Chronic or active liver disease
+221|Nystatin|Polyene Antifungal|Oral thrush, cutaneous and mucocutaneous candidiasis|Nystatin hypersensitivity
+222|Valacyclovir|Nucleoside Analogue Antiviral|Herpes zoster, genital herpes, cold sores|Hypersensitivity to valacyclovir or acyclovir
+223|Paxlovid (Nirmatrelvir-Ritonavir)|SARS-CoV-2 Protease Inhibitor / CYP3A4 Inhibitor|Mild-to-moderate COVID-19 in high-risk patients|Severe renal/hepatic impairment, concomitant CYP3A4-dependent narrow-therapeutic drugs
+224|Tenofovir Disoproxil|NRTI|HIV-1 infection, chronic hepatitis B, PrEP|Renal insufficiency without dose adjustment
+225|Emtricitabine|NRTI|HIV-1 combination therapy, PrEP|Emtricitabine hypersensitivity
+226|Dolutegravir|Integrase Strand Transfer Inhibitor|HIV-1 infection|Concomitant dofetilide, hypersensitivity
+227|Bictegravir|Integrase Strand Transfer Inhibitor|HIV-1 infection (as Biktarvy)|Concomitant dofetilide or rifampin
+228|Entecavir|Nucleoside Analogue|Chronic hepatitis B infection|Uncontrolled HIV (risk of HIV resistance)
+229|Sofosbuvir|HCV NS5B Polymerase Inhibitor|Chronic hepatitis C infection|Concomitant amiodarone (severe bradycardia risk with certain regimens)
+230|Fluvoxamine|SSRI|Obsessive-compulsive disorder, social anxiety disorder|Concomitant tizanidine, thioridazine, alosetron, pimozide, MAOIs
+231|Desvenlafaxine|SNRI|Major depressive disorder|Concomitant MAOIs
+232|Nortriptyline|Tricyclic Antidepressant (TCA)|Depression, neuropathic pain, smoking cessation|Recent MI, concomitant MAOIs
+233|Oxcarbazepine|Anticonvulsant|Focal-onset seizures|Oxcarbazepine or eslicarbazepine hypersensitivity
+234|Topiramate|Anticonvulsant|Epilepsy, migraine prophylaxis, weight management|Metabolic acidosis, pregnancy (cleft palate risk)
+235|Phenobarbital|Barbiturate Anticonvulsant|Status epilepticus, generalized seizures|Severe respiratory depression, porphyria, severe hepatic impairment
+236|Olanzapine|Atypical Antipsychotic|Schizophrenia, bipolar I disorder, treatment-resistant depression|Olanzapine hypersensitivity
+237|Aripiprazole|Atypical Antipsychotic (Partial Agonist)|Schizophrenia, bipolar I, adjunct in MDD, Tourette syndrome|Aripiprazole hypersensitivity
+238|Ziprasidone|Atypical Antipsychotic|Schizophrenia, bipolar mania|Known QT prolongation, recent acute MI, uncompensated heart failure
+239|Chlorpromazine|Typical Antipsychotic (Phenothiazine)|Schizophrenia, intractable hiccups, severe nausea/vomiting|Comatose states, CNS depression, bone marrow suppression
+240|Clonazepam|Benzodiazepine|Panic disorder, absence and myoclonic seizures|Significant liver disease, acute narrow-angle glaucoma
+241|Buspirone|Azapirone Anxiolytic|Generalized anxiety disorder|Concomitant MAOIs
+242|Methylphenidate|CNS Stimulant|ADHD, narcolepsy|Marked anxiety, glaucoma, tics/Tourette syndrome, concomitant MAOIs
+243|Amphetamine-Dextroamphetamine|CNS Stimulant|ADHD, narcolepsy|Advanced arteriosclerosis, symptomatic CVD, hyperthyroidism, concomitant MAOIs
+244|Atomoxetine|Selective Norepinephrine Reuptake Inhibitor|ADHD|Narrow-angle glaucoma, pheochromocytoma, concomitant MAOIs
+245|Donepezil|Acetylcholinesterase Inhibitor|Alzheimer disease dementia|Donepezil or piperidine derivative hypersensitivity
+246|Bisoprolol|Beta-1 Selective Blocker|Hypertension, chronic heart failure|Cardiogenic shock, overt cardiac failure, second- or third-degree AV block
+247|Labetalol|Beta / Alpha-1 Blocker|Hypertension, hypertensive emergency, pregnancy-induced hypertension|Asthma, overt cardiac failure, greater than first-degree heart block
+248|Dofetilide|Class III Antiarrhythmic|Atrial fibrillation/flutter conversion and maintenance|Congenital or acquired long QT, CrCl < 20 mL/min, concomitant verapamil/cimetidine
+249|Torsemide|Loop Diuretic|Edema associated with heart failure, renal or hepatic disease|Anuria, sulfonylurea/torsemide hypersensitivity
+250|Bumetanide|Loop Diuretic|Edema in congestive heart failure, hepatic and renal disease|Anuria, hepatic coma, severe electrolyte depletion
+251|Sacubitril-Valsartan|ARNI (Neprilysin Inhibitor / ARB)|Heart failure with reduced ejection fraction|Concomitant ACE inhibitor (within 36 hours), history of angioedema, pregnancy
+252|Linagliptin|DPP-4 Inhibitor|Type 2 diabetes mellitus|Linagliptin hypersensitivity
+253|Liraglutide|GLP-1 Receptor Agonist|Type 2 diabetes, chronic weight management|Personal/family history of MTC, MEN 2, pregnancy
+254|Tirzepatide|Dual GIP / GLP-1 Receptor Agonist|Type 2 diabetes, chronic weight management|Personal/family history of MTC, MEN 2
+255|Insulin Lispro|Rapid-Acting Prandial Insulin|Type 1 and Type 2 diabetes mellitus|Hypoglycemia episodes, insulin lispro hypersensitivity
+256|Propylthiouracil|Thionamide Antithyroid|Hyperthyroidism (first trimester pregnancy), thyroid storm|PTU hypersensitivity, severe hepatotoxicity risk
+257|Methylprednisolone|Systemic Corticosteroid|Severe inflammation, MS relapse, acute asthma, spinal cord injury|Systemic fungal infections, premature infants (benzyl alcohol formulations)
+258|Hydrocortisone|Systemic / Topical Corticosteroid|Adrenal insufficiency, septic shock, inflammatory dermatoses|Systemic fungal infections
+259|Zoledronic Acid|IV Bisphosphonate|Osteoporosis, hypercalcemia of malignancy, bone metastases|Hypocalcemia, CrCl < 35 mL/min
+260|Calcitriol|Active Vitamin D Analogue|Hypocalcemia in CKD, hypoparathyroidism|Hypercalcemia, vitamin D toxicity
+261|Polyethylene Glycol 3350|Osmotic Laxative|Occasional constipation, bowel preparation|Known or suspected bowel obstruction
+262|Lactulose|Osmotic Laxative / Ammonia-Lowering Agent|Hepatic encephalopathy, chronic constipation|Galactosemia, bowel obstruction
+263|Senna|Stimulant Laxative|Constipation (including opioid-induced)|Bowel obstruction, acute abdominal pain of unknown origin
+264|Docusate Sodium|Stool Softener|Constipation prevention|Intestinal obstruction, concomitant mineral oil
+265|Sucralfate|Mucosal Protectant|Duodenal ulcer, stress ulcer prophylaxis|Sucralfate hypersensitivity
+266|Bismuth Subsalicylate|Antidiarrheal / Gastroprotective|Traveler's diarrhea, dyspepsia, H. pylori quadruple therapy|Children/teens with viral illness (Reye syndrome), aspirin allergy, GI bleeding
+267|Mesalamine|5-Aminosalicylate (5-ASA)|Ulcerative colitis induction and maintenance|Salicylate or aminosalicylate hypersensitivity
+268|Ursodiol|Bile Acid|Primary biliary cholangitis, gallstone dissolution|Complete biliary obstruction, calcified cholesterol stones
+269|Rifaximin|Non-Absorbable Antibiotic|Hepatic encephalopathy, IBS-D, traveler's diarrhea|Rifaximin or rifamycin hypersensitivity
+270|Dicyclomine|Anticholinergic Antispasmodic|Irritable bowel syndrome|Obstructive uropathy, GI obstruction, myasthenia gravis, narrow-angle glaucoma
+271|Hyoscyamine|Anticholinergic Antispasmodic|GI spasms, IBS, peptic ulcer adjunct|Glaucoma, obstructive uropathy, myasthenia gravis, paralytic ileus
+272|Simethicone|Antiflatulent|Gas, bloating, abdominal discomfort|Simethicone hypersensitivity
+273|Cholestyramine|Bile Acid Sequestrant|Hyperlipidemia, pruritus from cholestasis, bile acid diarrhea|Complete biliary obstruction
+274|Levalbuterol|Short-Acting Beta-2 Agonist (SABA)|Acute bronchospasm in asthma and COPD|Levalbuterol hypersensitivity
+275|Ipratropium|Short-Acting Muscarinic Antagonist (SAMA)|COPD maintenance, acute asthma adjunct, rhinorrhea|Ipratropium or atropine hypersensitivity
+276|Fluticasone Propionate|Inhaled / Intranasal Corticosteroid|Asthma maintenance, allergic rhinitis|Primary treatment of status asthmaticus
+277|Budesonide-Formoterol|ICS / LABA Combination|Asthma maintenance/reliever, COPD maintenance|Primary treatment of status asthmaticus
+278|Loratadine|Second-Generation Antihistamine|Allergic rhinitis, chronic idiopathic urticaria|Loratadine hypersensitivity
+279|Fexofenadine|Second-Generation Antihistamine|Seasonal allergic rhinitis, chronic urticaria|Fexofenadine hypersensitivity
+280|Hydroxyzine|First-Generation Antihistamine|Anxiety, pruritus, preoperative sedation|QT prolongation, early pregnancy
+281|Azelastine|Intranasal Antihistamine|Allergic and vasomotor rhinitis|Azelastine hypersensitivity
+282|Guaifenesin|Expectorant|Productive cough, chest congestion|Guaifenesin hypersensitivity
+283|Dextromethorphan|Antitussive|Non-productive cough|Concomitant MAOIs (serotonin syndrome risk)
+284|Benzonatate|Non-Narcotic Antitussive|Symptomatic relief of cough|Children < 10 years (fatal overdose if chewed)
+285|Epinephrine|Alpha / Beta Adrenergic Agonist|Anaphylaxis, cardiac arrest, severe croup|No absolute contraindication in life-threatening anaphylaxis
+286|Omalizumab|Anti-IgE Monoclonal Antibody|Severe allergic asthma, chronic spontaneous urticaria, nasal polyps|Omalizumab hypersensitivity
+287|Dupilumab|IL-4 / IL-13 Receptor Antagonist|Atopic dermatitis, eosinophilic asthma, chronic rhinosinusitis|Dupilumab hypersensitivity
+288|Roflumilast|PDE-4 Inhibitor|Severe COPD with chronic bronchitis|Moderate-to-severe hepatic impairment (Child-Pugh B or C)
+289|Meloxicam|NSAID (Preferential COX-2)|Osteoarthritis, rheumatoid arthritis|CABG surgery, active GI bleeding, third-trimester pregnancy
+290|Ketorolac|Potent NSAID|Short-term (<= 5 days) moderate-to-severe acute pain|Active peptic ulcer, severe renal impairment, CABG, labor/delivery
+291|Indomethacin|NSAID|Acute gout, ankylosing spondylitis, PDA closure|CABG surgery, active GI bleeding, severe renal/hepatic disease
+292|Hydromorphone|Opioid Analgesic|Severe acute or chronic pain|Significant respiratory depression, acute/severe asthma, paralytic ileus
+293|Fentanyl|Potent Opioid Analgesic|Severe pain, anesthesia, breakthrough cancer pain|Opioid-naive patients (transdermal), severe respiratory depression
+294|Buprenorphine|Partial Mu-Opioid Agonist|Opioid use disorder, chronic severe pain|Significant respiratory depression, paralytic ileus
+295|Methadone|Long-Acting Opioid Agonist|Opioid use disorder, severe chronic pain|Significant respiratory depression, acute bronchial asthma, QT prolongation
+296|Naltrexone|Opioid Receptor Antagonist|Alcohol use disorder, opioid use disorder (after detox)|Current opioid use or acute opioid withdrawal, acute hepatitis
+297|Baclofen|GABA-B Agonist (Muscle Relaxant)|Spasticity (MS, spinal cord injury)|Baclofen hypersensitivity (avoid abrupt withdrawal)
+298|Methocarbamol|Centrally Acting Muscle Relaxant|Acute musculoskeletal pain and spasm|Methocarbamol hypersensitivity
+299|Rizatriptan|5-HT1B/1D Agonist (Triptan)|Acute migraine|Ischemic heart disease, cerebrovascular syndromes, concomitant MAOIs
+300|Mirabegron|Beta-3 Adrenergic Agonist|Overactive bladder|Severe uncontrolled hypertension
+301|Azathioprine|Immunosuppressant (Purine Analogue)|Organ transplant rejection, IBD, autoimmune hepatitis|Pregnancy (relative), concomitant febuxostat
+302|Mycophenolate Mofetil|Immunosuppressant (IMPDH Inhibitor)|Organ transplant rejection, lupus nephritis|Pregnancy (teratogenic), hypersensitivity
+303|Epoetin Alfa|Erythropoiesis-Stimulating Agent|Anemia of CKD, chemotherapy-induced anemia|Uncontrolled hypertension, pure red cell aplasia
+304|Ferrous Sulfate|Oral Iron Supplement|Iron deficiency anemia|Hemochromatosis, hemosiderosis, hemolytic anemia
+305|Cyanocobalamin|Vitamin B12|Vitamin B12 deficiency, pernicious anemia|Cobalt or cyanocobalamin hypersensitivity
+306|Folic Acid|Vitamin B9|Folate deficiency, neural tube defect prevention, methotrexate rescue|Untreated vitamin B12 deficiency (masks hematologic signs)
+307|Potassium Chloride|Electrolyte Supplement|Hypokalemia treatment and prevention|Hyperkalemia, severe renal impairment, GI motility disorders (solid forms)
+308|Magnesium Oxide|Mineral Supplement / Antacid|Hypomagnesemia, dyspepsia, constipation|Severe renal impairment (hypermagnesemia risk)
+309|Calcium Carbonate|Calcium Supplement / Antacid|Hypocalcemia, osteoporosis adjunct, heartburn|Hypercalcemia, hypercalciuria
+310|Latanoprost|Prostaglandin F2-Alpha Analogue|Open-angle glaucoma, ocular hypertension|Latanoprost hypersensitivity
+311|Timolol Ophthalmic|Ophthalmic Beta-Blocker|Open-angle glaucoma, ocular hypertension|Asthma, severe COPD, sinus bradycardia, overt cardiac failure
+312|Isotretinoin|Systemic Retinoid|Severe recalcitrant nodular acne|Pregnancy (teratogenic — iPLEDGE), concomitant tetracyclines
+313|Mupirocin|Topical Antibiotic|Impetigo, nasal MRSA decolonization|Mupirocin hypersensitivity
+314|St. John's Wort|Herbal Supplement (CYP3A4 / P-gp Inducer)|Mild-to-moderate depressive symptoms (OTC)|Concomitant SSRIs, warfarin, oral contraceptives, cyclosporine, digoxin
+[INTERACTIONS]
+0|1|MAJOR|Increased risk of severe gastrointestinal and systemic bleeding due to synergistic antiplatelet and anticoagulant effects.
+0|2|MODERATE|Ibuprofen competitively blocks aspirin's irreversible platelet COX-1 acetylation, reducing cardioprotective efficacy.
+0|3|MODERATE|Concurrent NSAID use increases gastrointestinal ulceration and bleeding risk and may blunt aspirin's antiplatelet effect.
+0|7|MAJOR|Dual antiplatelet therapy significantly elevates risk of major gastrointestinal and intracranial hemorrhage.
+0|8|MAJOR|Concurrent antiplatelet and Factor Xa inhibition substantially increases major bleeding risk.
+0|9|MAJOR|Combined antiplatelet and anticoagulant activity elevates risk of severe bleeding events.
+0|10|MAJOR|Increased bleeding risk when aspirin is combined with direct thrombin inhibition.
+0|11|MAJOR|Synergistic bleeding risk when antiplatelet therapy is combined with low molecular weight heparin.
+0|12|MODERATE|High-dose aspirin may attenuate the antihypertensive and vasodilatory effects of ACE inhibitors.
+0|53|MODERATE|Additive gastrointestinal mucosal irritation increases risk of peptic ulceration and GI bleeding.
+0|74|MODERATE|SSRIs impair platelet serotonin uptake, compounding GI bleeding risk when combined with aspirin.
+1|2|MAJOR|NSAIDs cause GI mucosal injury and platelet inhibition, markedly increasing life-threatening hemorrhage risk with warfarin.
+1|3|MAJOR|High risk of severe gastrointestinal hemorrhage and elevated INR when naproxen is combined with warfarin.
+1|4|MAJOR|Diclofenac increases risk of major gastrointestinal bleeding in anticoagulated patients.
+1|5|MODERATE|Even COX-2 selective NSAIDs can elevate INR and increase bleeding risk in patients taking warfarin.
+1|6|MODERATE|High or prolonged daily doses of acetaminophen (>2g/day) can potentiate warfarin's anticoagulant effect and raise INR.
+1|7|MAJOR|Combined anticoagulant and P2Y12 antiplatelet therapy carries a high risk of severe bleeding.
+1|38|MAJOR|Amiodarone inhibits CYP2C9 and CYP3A4, drastically reducing warfarin clearance and causing dangerous INR spikes.
+1|63|MODERATE|Azithromycin may potentiate warfarin's anticoagulant effect; closer INR monitoring is recommended.
+1|64|MAJOR|Clarithromycin inhibits warfarin metabolism and alters gut flora vitamin K synthesis, causing marked INR elevation.
+1|66|MAJOR|Ciprofloxacin inhibits CYP1A2 and alters gut flora, increasing warfarin levels and bleeding risk.
+1|69|MAJOR|Metronidazole strongly inhibits CYP2C9-mediated clearance of S-warfarin, markedly increasing hemorrhage risk.
+1|70|MAJOR|Trimethoprim inhibits CYP2C9 and displaces warfarin from protein binding, leading to severe INR elevation.
+1|71|MAJOR|Fluconazole is a potent CYP2C9 inhibitor that significantly increases warfarin exposure and bleeding risk.
+1|74|MODERATE|Sertraline inhibits platelet aggregation and weakly inhibits CYP2C9, increasing bleeding risk with warfarin.
+1|75|MODERATE|Fluoxetine inhibits CYP2C9 and impairs platelet function, elevating hemorrhage risk on warfarin.
+2|12|MODERATE|NSAIDs inhibit renal prostaglandins, diminishing ACE inhibitor antihypertensive efficacy and risking acute kidney injury.
+2|15|MODERATE|NSAIDs reduce the blood-pressure-lowering effect of ARBs and increase risk of nephrotoxicity, especially in dehydrated patients.
+2|28|MODERATE|Ibuprofen reduces natriuretic and diuretic efficacy of furosemide by inhibiting renal prostaglandin synthesis.
+2|29|MODERATE|Concurrent use increases risk of hyperkalemia and acute renal function decline.
+2|53|MODERATE|Combined corticosteroid and NSAID therapy significantly increases risk of peptic ulcer and GI bleeding.
+2|74|MODERATE|Increased risk of upper gastrointestinal bleeding due to combined mucosal irritation and impaired platelet aggregation.
+2|91|MAJOR|NSAIDs reduce renal lithium clearance by up to 25%, precipitating potentially fatal lithium toxicity.
+3|12|MODERATE|Naproxen blunts the antihypertensive effect of lisinopril and increases risk of renal impairment.
+3|28|MODERATE|Diminished diuretic and antihypertensive response to furosemide; increased nephrotoxicity risk.
+3|91|MAJOR|Naproxen decreases renal excretion of lithium, leading to elevated serum lithium levels and toxicity.
+4|12|MODERATE|Diclofenac reduces antihypertensive efficacy of lisinopril and increases risk of acute kidney injury.
+4|91|MAJOR|Reduced renal lithium clearance increases serum concentrations and risk of neurotoxicity.
+6|69|MINOR|Chronic heavy alcohol use or enzyme inducers alter acetaminophen metabolism, though metronidazole has minimal direct interaction.
+7|55|MAJOR|Omeprazole inhibits CYP2C19, preventing bioactivation of clopidogrel into its active metabolite and reducing antiplatelet efficacy.
+7|57|MAJOR|Esomeprazole strongly inhibits CYP2C19, significantly reducing clopidogrel's cardioprotective antiplatelet activity.
+7|75|MODERATE|Fluoxetine inhibits CYP2C19, potentially diminishing clopidogrel activation and antiplatelet response.
+8|38|MODERATE|Amiodarone inhibits P-gp and CYP3A4, increasing apixaban plasma concentrations and bleeding risk.
+8|64|MAJOR|Strong dual CYP3A4 and P-gp inhibition by clarithromycin markedly increases apixaban exposure and bleeding risk.
+8|72|MAJOR|Itraconazole potently inhibits CYP3A4 and P-gp, significantly raising apixaban levels and hemorrhage risk.
+8|93|MAJOR|Carbamazepine strongly induces CYP3A4 and P-gp, reducing apixaban concentrations and risking stroke or thrombosis.
+9|38|MODERATE|Combined P-gp and weak CYP3A4 inhibition increases rivaroxaban exposure, particularly in renal impairment.
+9|64|MAJOR|Clarithromycin increases rivaroxaban AUC and Cmax via CYP3A4/P-gp inhibition, elevating bleeding risk.
+9|72|MAJOR|Potent CYP3A4 and P-gp inhibition markedly raises rivaroxaban concentrations and major bleeding risk.
+9|93|MAJOR|Carbamazepine accelerates rivaroxaban clearance via CYP3A4/P-gp induction, leading to subtherapeutic anticoagulation.
+10|38|MODERATE|Amiodarone inhibits P-gp efflux, increasing dabigatran bioavailability and bleeding risk.
+10|21|MODERATE|Verapamil inhibits P-gp and elevates dabigatran plasma concentrations; dose separation or reduction may be required.
+12|29|MAJOR|Combining an ACE inhibitor with spironolactone suppresses aldosterone from two pathways, causing severe hyperkalemia.
+12|91|MAJOR|ACE inhibitors reduce sodium reabsorption and decrease renal lithium clearance, causing lithium toxicity.
+13|29|MAJOR|High risk of life-threatening hyperkalemia when enalapril is combined with potassium-sparing diuretics.
+15|29|MAJOR|Combined ARB and aldosterone blockade substantially increases risk of severe hyperkalemia.
+15|91|MODERATE|ARBs can decrease renal lithium excretion, requiring close serum lithium monitoring.
+18|31|MODERATE|Amlodipine weakly inhibits CYP3A4, increasing simvastatin exposure and myopathy risk; limit simvastatin to 20 mg/day.
+20|22|MAJOR|Additive negative chronotropic and dromotropic effects can cause severe bradycardia, AV block, or heart failure.
+20|31|MAJOR|Diltiazem inhibits CYP3A4, substantially raising simvastatin levels and increasing risk of rhabdomyolysis.
+20|37|MODERATE|Diltiazem slows AV nodal conduction and reduces digoxin renal clearance, risking bradycardia and digitalis toxicity.
+21|22|MAJOR|Concurrent non-dihydropyridine CCB and beta-blocker use can trigger profound bradycardia, heart block, and hypotension.
+21|23|MAJOR|High risk of severe AV conduction block, bradycardia, and cardiogenic shock.
+21|31|MAJOR|Verapamil inhibits CYP3A4, markedly increasing simvastatin serum concentrations and myopathy risk.
+21|37|MAJOR|Verapamil inhibits P-gp and increases serum digoxin levels by 50-75%, precipitating digoxin toxicity.
+22|24|MODERATE|Duplicate beta-adrenergic blockade increases risk of excessive bradycardia, hypotension, and bronchospasm.
+22|37|MODERATE|Additive AV nodal slowing increases risk of symptomatic bradycardia and complete heart block.
+24|99|MAJOR|Non-selective beta-blockade antagonizes beta-2 bronchodilation from albuterol and can precipitate severe bronchospasm.
+28|37|MAJOR|Furosemide-induced hypokalemia sensitizes the myocardium to digoxin, precipitating life-threatening arrhythmias.
+28|91|MODERATE|Loop diuretic sodium depletion increases proximal tubular lithium reabsorption, raising lithium levels.
+26|37|MODERATE|Thiazide-induced hypokalemia and hypomagnesemia increase susceptibility to digoxin toxicity.
+26|91|MAJOR|Thiazide diuretics significantly reduce renal lithium clearance, often causing severe lithium toxicity.
+30|64|MAJOR|Clarithromycin inhibits CYP3A4 and OATP1B1, markedly increasing atorvastatin exposure and risk of rhabdomyolysis.
+30|72|MAJOR|Itraconazole inhibits CYP3A4 metabolism of atorvastatin, elevating risk of severe myopathy and rhabdomyolysis.
+31|36|MAJOR|Gemfibrozil inhibits statin glucuronidation and OATP1B1 uptake, causing severe myopathy and rhabdomyolysis; contraindicated.
+31|38|MODERATE|Amiodarone inhibits CYP3A4, increasing simvastatin levels and myopathy risk; cap simvastatin at 20 mg daily.
+31|64|MAJOR|Strong CYP3A4 inhibition by clarithromycin sharply elevates simvastatin levels and rhabdomyolysis risk; contraindicated.
+31|65|MAJOR|Erythromycin inhibits CYP3A4, increasing simvastatin plasma levels and risk of muscle breakdown.
+31|71|MODERATE|Fluconazole moderately increases statin exposure; monitor for unexplained muscle pain or weakness.
+31|72|MAJOR|Itraconazole is a potent CYP3A4 inhibitor that dramatically raises simvastatin concentrations; contraindicated.
+32|36|MODERATE|Gemfibrozil increases rosuvastatin exposure via OATP1B1 inhibition, elevating myopathy risk.
+37|38|MAJOR|Amiodarone inhibits P-gp and reduces digoxin clearance, doubling serum digoxin concentrations and risking toxicity.
+38|59|MAJOR|Additive QT interval prolongation increases risk of Torsades de Pointes ventricular arrhythmia.
+38|63|MODERATE|Concurrent macrolide and amiodarone use causes additive QT prolongation and arrhythmia risk.
+38|66|MAJOR|Ciprofloxacin prolongs the QT interval, compounding Torsades de Pointes risk with amiodarone.
+38|67|MAJOR|Levofloxacin causes additive QT prolongation when combined with amiodarone.
+38|77|MAJOR|Citalopram dose-dependently prolongs QT interval; combining with amiodarone risks fatal arrhythmias.
+38|90|MAJOR|Additive QT prolongation between haloperidol and amiodarone elevates risk of Torsades de Pointes.
+39|41|MAJOR|Synergistic cGMP accumulation causes profound, potentially fatal hypotension; strictly contraindicated within 24 hours.
+39|42|MAJOR|Severe, life-threatening hypotension due to combined nitric oxide donation and PDE-5 inhibition; contraindicated within 48 hours.
+40|41|MAJOR|Profound vasodilatory hypotension; concurrent use of organic nitrates and sildenafil is strictly contraindicated.
+40|42|MAJOR|Life-threatening drop in blood pressure; tadalafil and isosorbide are strictly contraindicated.
+43|28|MODERATE|Furosemide can increase metformin plasma levels and alter renal hemodynamics; monitor renal function and glycemic control.
+44|70|MODERATE|Trimethoprim/sulfamethoxazole components can potentiate sulfonylurea insulin release, causing severe hypoglycemia.
+44|71|MODERATE|Fluconazole inhibits CYP2C9 metabolism of glipizide, increasing risk of prolonged hypoglycemia.
+45|66|MODERATE|Fluoroquinolones dysregulate glucose homeostasis and potentiate glyburide, causing severe hypoglycemia.
+49|24|MODERATE|Propranolol masks adrenergic warning signs of hypoglycemia (tachycardia, tremor) and prolongs recovery from low blood sugar.
+51|55|MINOR|Omeprazole raises gastric pH, which can reduce oral absorption of levothyroxine tablets and increase TSH.
+55|76|MODERATE|Omeprazole inhibits CYP2C19, increasing escitalopram plasma concentrations and QT prolongation risk.
+55|77|MODERATE|Omeprazole inhibits CYP2C19, raising citalopram levels and increasing risk of dose-dependent QT prolongation.
+59|74|MODERATE|Concurrent serotonergic activity increases risk of serotonin syndrome and additive QT prolongation.
+59|97|MAJOR|Tramadol and ondansetron increase serotonin syndrome risk and ondansetron may reduce tramadol analgesic efficacy.
+60|74|MODERATE|Increased risk of serotonin syndrome and extrapyramidal symptoms when dopamine blockade meets SSRI therapy.
+60|90|MAJOR|Additive central dopamine D2 receptor antagonism significantly raises risk of severe dystonia and neuroleptic malignant syndrome.
+64|84|MAJOR|Clarithromycin strongly inhibits CYP3A4, sharply reducing alprazolam clearance and causing profound CNS sedation.
+66|51|MODERATE|Ciprofloxacin may decrease oral absorption of levothyroxine if taken concurrently; separate administration by at least 4 hours.
+66|92|MODERATE|Ciprofloxacin can alter valproate metabolism and lower seizure threshold.
+68|51|MODERATE|Doxycycline and calcium/iron supplements bind levothyroxine in the gut; separate doses by 4 hours.
+69|91|MODERATE|Metronidazole may reduce renal clearance of lithium, increasing serum lithium concentrations and toxicity risk.
+72|84|MAJOR|Itraconazole potently inhibits CYP3A4, drastically elevating alprazolam levels and causing excessive sedation; contraindicated.
+74|79|MAJOR|Duplicate serotonergic reuptake inhibition carries a high risk of potentially fatal serotonin syndrome.
+74|82|MODERATE|Additive serotonergic stimulation increases risk of serotonin syndrome, agitation, and autonomic instability.
+74|83|MAJOR|Sertraline inhibits CYP2D6 and adds serotonergic activity, risking TCA toxicity and serotonin syndrome.
+74|97|MAJOR|High risk of serotonin syndrome; additionally, CYP2D6 inhibition may reduce tramadol conversion to its active opioid metabolite.
+75|83|MAJOR|Fluoxetine potently inhibits CYP2D6, dramatically increasing amitriptyline plasma levels and risking cardiotoxicity and serotonin syndrome.
+75|97|MAJOR|Potent CYP2D6 inhibition blocks tramadol bioactivation while additive serotonergic effects elevate serotonin syndrome and seizure risk.
+76|97|MAJOR|Combined serotonergic activity elevates risk of serotonin syndrome and lowers seizure threshold.
+79|97|MAJOR|Dual serotonin and norepinephrine reuptake inhibition with tramadol significantly increases risk of serotonin syndrome and seizures.
+80|97|MAJOR|Concurrent SNRI and tramadol therapy markedly raises risk of serotonin syndrome and convulsions.
+81|97|MAJOR|Bupropion lowers seizure threshold and inhibits CYP2D6, compounding tramadol-induced seizure risk.
+84|98|MAJOR|Concurrent benzodiazepine and opioid therapy causes synergistic CNS and respiratory depression, coma, and death.
+85|98|MAJOR|High risk of profound sedation, respiratory depression, coma, and fatal overdose.
+86|98|MAJOR|Additive GABAergic and opioid respiratory depression markedly increases risk of fatal overdose.
+87|98|MODERATE|Additive CNS and respiratory depression when sedative-hypnotics are combined with opioid analgesics.
+92|94|MAJOR|Valproate inhibits UGT1A4 glucuronidation of lamotrigine, doubling its half-life and sharply increasing risk of Stevens-Johnson syndrome.
+93|94|MODERATE|Carbamazepine induces lamotrigine glucuronidation, reducing lamotrigine levels and increasing CNS neurotoxicity.
+95|98|MAJOR|Gabapentinoids potentiate opioid-induced central respiratory depression, increasing risk of overdose mortality.
+96|98|MAJOR|Pregabalin and morphine produce synergistic CNS and respiratory depression; monitor respiratory status closely.
+1|132|MODERATE|Omeprazole inhibits CYP2C19/CYP2C9, potentially increasing warfarin levels and INR.
+1|177|MAJOR|TMP/SMX strongly inhibits CYP2C9 and displaces warfarin, causing severe INR elevation and bleeding.
+1|178|MAJOR|Metronidazole inhibits S-warfarin metabolism via CYP2C9, markedly increasing bleeding risk.
+1|181|MAJOR|Fluconazole potently inhibits CYP2C9, causing dangerous INR spikes and hemorrhage.
+1|183|MAJOR|Rifampin strongly induces CYP2C9/CYP3A4, drastically reducing warfarin efficacy and increasing thrombosis risk.
+1|104|MAJOR|Amiodarone inhibits CYP2C9 and CYP3A4, requiring 30-50% warfarin dose reduction.
+1|157|MODERATE|Carbamazepine induces hepatic enzymes, decreasing warfarin anticoagulant effect.
+1|158|MODERATE|Phenytoin has biphasic effects on warfarin; initially increases INR then reduces it via induction.
+1|124|MODERATE|Levothyroxine increases catabolism of vitamin K-dependent clotting factors, potentiating warfarin.
+1|129|MODERATE|Allopurinol may inhibit warfarin metabolism and increase bleeding risk.
+1|144|MODERATE|Sertraline impairs platelet serotonin uptake and may increase bleeding risk with warfarin.
+1|145|MODERATE|Fluoxetine inhibits CYP2C9 and platelet aggregation, increasing bleeding risk with warfarin.
+1|172|MODERATE|Azithromycin can potentiate warfarin anticoagulation; monitor INR closely.
+1|173|MAJOR|Clarithromycin inhibits warfarin clearance and alters gut flora, increasing hemorrhage risk.
+1|174|MODERATE|Ciprofloxacin may elevate INR and bleeding risk in patients stabilized on warfarin.
+1|114|MAJOR|Fenofibrate potentiates warfarin by displacing it from plasma proteins and inhibiting CYP2C9.
+1|115|MAJOR|Gemfibrozil significantly increases warfarin anticoagulant effect and bleeding risk.
+7|132|MAJOR|Omeprazole inhibits CYP2C19, reducing conversion of clopidogrel to its active antiplatelet metabolite.
+7|145|MODERATE|Fluoxetine inhibits CYP2C19, potentially blunting clopidogrel antiplatelet efficacy.
+7|181|MODERATE|Fluconazole inhibits CYP2C19, reducing clopidogrel bioactivation.
+8|183|MAJOR|Rifampin induces CYP3A4 and P-gp, markedly reducing apixaban exposure and stroke protection.
+8|157|MAJOR|Carbamazepine induces CYP3A4/P-gp, decreasing apixaban plasma concentrations.
+8|158|MAJOR|Phenytoin induces CYP3A4/P-gp, reducing apixaban efficacy.
+8|182|MAJOR|Itraconazole inhibits CYP3A4 and P-gp, significantly increasing apixaban bleeding risk.
+8|173|MODERATE|Clarithromycin inhibits CYP3A4/P-gp, increasing apixaban exposure.
+9|183|MAJOR|Rifampin strongly reduces rivaroxaban levels via CYP3A4/P-gp induction.
+9|157|MAJOR|Carbamazepine decreases rivaroxaban exposure, risking thromboembolism.
+9|182|MAJOR|Itraconazole markedly increases rivaroxaban levels and bleeding risk.
+9|173|MODERATE|Clarithromycin increases rivaroxaban exposure via CYP3A4/P-gp inhibition.
+10|183|MAJOR|Rifampin induces P-gp, reducing dabigatran concentrations by up to 66%.
+10|104|MODERATE|Amiodarone inhibits P-gp, increasing dabigatran exposure.
+12|100|MAJOR|Lisinopril + Spironolactone increases risk of life-threatening hyperkalemia.
+12|101|MAJOR|Lisinopril + Eplerenone increases risk of severe hyperkalemia.
+12|102|MAJOR|Concomitant ACE inhibitor and Sacubitril/Valsartan is contraindicated due to angioedema risk.
+12|154|MAJOR|Lisinopril reduces renal lithium clearance, risking lithium toxicity.
+12|177|MAJOR|TMP/SMX + Lisinopril significantly increases risk of severe hyperkalemia.
+13|100|MAJOR|Enalapril + Spironolactone increases risk of hyperkalemia; monitor serum potassium.
+13|102|MAJOR|Concomitant Enalapril and Sacubitril/Valsartan is contraindicated (angioedema risk).
+13|154|MAJOR|Enalapril decreases lithium excretion, risking lithium toxicity.
+14|100|MAJOR|Ramipril + Spironolactone elevates serum potassium and risk of hyperkalemia.
+14|102|MAJOR|Ramipril + Sacubitril/Valsartan is contraindicated due to high angioedema risk.
+15|100|MAJOR|Losartan + Spironolactone increases risk of hyperkalemia.
+15|154|MAJOR|Losartan reduces renal clearance of lithium, risking toxicity.
+15|177|MODERATE|TMP/SMX + Losartan increases risk of hyperkalemia.
+16|100|MAJOR|Valsartan + Spironolactone increases risk of hyperkalemia.
+16|154|MAJOR|Valsartan can elevate serum lithium levels to toxic range.
+18|112|MAJOR|Amlodipine inhibits CYP3A4, increasing simvastatin exposure and myopathy/rhabdomyolysis risk (limit simvastatin to 20 mg).
+18|192|MODERATE|Amlodipine may increase cyclosporine blood levels.
+18|193|MODERATE|Amlodipine can increase tacrolimus exposure via CYP3A4 inhibition.
+20|112|MAJOR|Diltiazem inhibits CYP3A4, markedly increasing simvastatin levels and rhabdomyolysis risk.
+20|110|MODERATE|Diltiazem increases atorvastatin exposure via CYP3A4 inhibition.
+20|103|MODERATE|Diltiazem increases digoxin levels and additive AV nodal blockade.
+20|104|MAJOR|Diltiazem + Amiodarone causes additive sinus bradycardia and AV block.
+20|162|MODERATE|Diltiazem inhibits CYP3A4, prolonging alprazolam sedation.
+20|157|MAJOR|Diltiazem inhibits CYP3A4, causing carbamazepine toxicity.
+21|112|MAJOR|Verapamil inhibits CYP3A4, increasing simvastatin myopathy risk (max 10 mg).
+21|103|MAJOR|Verapamil inhibits P-gp, increasing digoxin levels by 50-75% and risking AV block.
+21|104|MAJOR|Verapamil + Amiodarone causes severe bradycardia and AV block.
+21|157|MAJOR|Verapamil inhibits carbamazepine metabolism, causing neurotoxicity.
+22|145|MAJOR|Fluoxetine potently inhibits CYP2D6, markedly increasing metoprolol levels and bradycardia.
+22|150|MODERATE|Bupropion inhibits CYP2D6, increasing metoprolol exposure.
+22|104|MAJOR|Metoprolol + Amiodarone increases risk of severe bradycardia and AV block.
+22|103|MODERATE|Metoprolol + Digoxin causes additive AV nodal slowing and bradycardia.
+24|145|MODERATE|Fluoxetine inhibits CYP2D6, increasing propranolol levels.
+24|104|MAJOR|Propranolol + Amiodarone causes additive bradycardia and hypotension.
+24|138|MAJOR|Propranolol (non-selective beta blocker) antagonizes albuterol bronchodilation and can trigger bronchospasm.
+24|169|MODERATE|Propranolol increases sumatriptan plasma concentrations.
+28|103|MAJOR|Furosemide-induced hypokalemia sensitizes myocardium to digoxin toxicity and arrhythmias.
+28|154|MAJOR|Furosemide causes sodium depletion, reducing lithium clearance and risking toxicity.
+28|180|MODERATE|Furosemide + Vancomycin increases risk of ototoxicity and nephrotoxicity.
+28|106|MAJOR|Furosemide-induced hypokalemia increases risk of Torsades de Pointes with sotalol.
+26|154|MAJOR|Hydrochlorothiazide reduces renal lithium clearance, frequently causing lithium toxicity.
+26|103|MAJOR|Thiazide-induced hypokalemia predisposes to digoxin toxicity.
+26|128|MODERATE|Thiazides may cause hypercalcemia; monitor calcium with bisphosphonates.
+108|186|MAJOR|Isosorbide mononitrate + Sildenafil causes life-threatening, refractory hypotension (contraindicated).
+109|186|MAJOR|Nitroglycerin + Sildenafil causes severe, potentially fatal hypotension (contraindicated).
+104|103|MAJOR|Amiodarone inhibits P-gp, doubling digoxin levels; reduce digoxin dose by 50%.
+104|112|MAJOR|Amiodarone inhibits CYP3A4, increasing simvastatin rhabdomyolysis risk.
+104|106|MAJOR|Amiodarone + Sotalol causes additive QT prolongation and Torsades de Pointes.
+104|174|MAJOR|Amiodarone + Ciprofloxacin increases risk of QT prolongation and Torsades de Pointes.
+104|175|MAJOR|Amiodarone + Levofloxacin increases risk of QT prolongation and arrhythmias.
+104|135|MAJOR|Amiodarone + Ondansetron causes additive QT prolongation.
+104|147|MAJOR|Amiodarone + Citalopram increases risk of Torsades de Pointes.
+104|168|MAJOR|Amiodarone + Haloperidol causes additive QT prolongation.
+112|173|MAJOR|Clarithromycin strongly inhibits CYP3A4, causing simvastatin-induced rhabdomyolysis (contraindicated).
+112|182|MAJOR|Itraconazole strongly inhibits CYP3A4, risking simvastatin rhabdomyolysis (contraindicated).
+112|115|MAJOR|Gemfibrozil inhibits OATP1B1 and glucuronidation of simvastatin, causing rhabdomyolysis (contraindicated).
+112|192|MAJOR|Cyclosporine markedly increases simvastatin levels and rhabdomyolysis risk (contraindicated).
+110|173|MODERATE|Clarithromycin inhibits CYP3A4, increasing atorvastatin myopathy risk.
+110|182|MODERATE|Itraconazole increases atorvastatin exposure; use lowest effective dose.
+110|192|MAJOR|Cyclosporine inhibits OATP1B1/CYP3A4, markedly increasing atorvastatin myopathy risk.
+111|115|MODERATE|Gemfibrozil increases rosuvastatin exposure; limit rosuvastatin to 10 mg.
+111|192|MAJOR|Cyclosporine increases rosuvastatin AUC 7-fold; limit rosuvastatin to 5 mg.
+116|177|MODERATE|TMP/SMX inhibits OCT2/MATE1, increasing metformin levels and lactic acidosis risk.
+117|181|MODERATE|Fluconazole inhibits CYP2C9, increasing glipizide levels and hypoglycemia risk.
+117|177|MODERATE|TMP/SMX potentiates glipizide, risking severe hypoglycemia.
+118|181|MODERATE|Fluconazole inhibits CYP2C9, increasing glimepiride hypoglycemia risk.
+124|132|MODERATE|Omeprazole increases gastric pH, reducing oral levothyroxine absorption.
+124|133|MODERATE|Pantoprazole may reduce levothyroxine absorption by raising gastric pH.
+126|174|MAJOR|Prednisone + Ciprofloxacin significantly increases risk of tendonitis and tendon rupture.
+126|175|MAJOR|Prednisone + Levofloxacin increases risk of Achilles tendon rupture.
+129|190|MODERATE|Allopurinol may increase methotrexate toxicity; monitor CBC.
+130|173|MAJOR|Clarithromycin inhibits CYP3A4 and P-gp, causing fatal colchicine toxicity.
+130|182|MAJOR|Itraconazole inhibits CYP3A4/P-gp, risking life-threatening colchicine toxicity.
+130|192|MAJOR|Cyclosporine inhibits P-gp/CYP3A4, causing severe colchicine neuromyopathy.
+130|112|MODERATE|Colchicine + Simvastatin increases risk of myopathy and rhabdomyolysis.
+144|194|MAJOR|Sertraline + Tramadol increases risk of serotonin syndrome and seizures.
+144|148|MAJOR|Sertraline + Venlafaxine increases risk of serotonin syndrome.
+144|149|MAJOR|Sertraline + Duloxetine increases risk of serotonin syndrome.
+144|152|MODERATE|Sertraline + Trazodone increases risk of serotonin syndrome.
+144|169|MODERATE|Sertraline + Sumatriptan carries additive risk of serotonin syndrome.
+145|194|MAJOR|Fluoxetine + Tramadol causes serotonin syndrome and reduces tramadol analgesia via CYP2D6 inhibition.
+145|153|MAJOR|Fluoxetine inhibits CYP2D6, markedly increasing amitriptyline levels and cardiotoxicity.
+145|168|MODERATE|Fluoxetine increases haloperidol levels via CYP2D6 inhibition.
+145|167|MODERATE|Fluoxetine increases risperidone exposure via CYP2D6 inhibition.
+146|135|MODERATE|Escitalopram + Ondansetron increases risk of QT prolongation and serotonin syndrome.
+147|135|MAJOR|Citalopram + Ondansetron causes additive QT prolongation and Torsades de Pointes.
+147|181|MODERATE|Fluconazole inhibits CYP2C19, increasing citalopram levels and QT prolongation.
+150|194|MAJOR|Bupropion + Tramadol lowers seizure threshold and increases seizure risk.
+154|155|MODERATE|Lithium + Valproic Acid increases tremor and weight gain.
+155|156|MAJOR|Valproic acid inhibits lamotrigine glucuronidation, doubling lamotrigine levels and SJS/TEN risk.
+155|157|MODERATE|Valproic acid inhibits epoxide hydrolase, increasing active carbamazepine-10,11-epoxide toxicity.
+157|156|MODERATE|Carbamazepine induces lamotrigine clearance, reducing its efficacy.
+157|162|MODERATE|Carbamazepine induces CYP3A4, markedly reducing alprazolam levels.
+157|166|MODERATE|Carbamazepine induces CYP3A4, reducing quetiapine exposure by up to 80%.
+157|173|MAJOR|Clarithromycin inhibits CYP3A4, causing acute carbamazepine toxicity.
+158|181|MODERATE|Fluconazole inhibits CYP2C9/2C19, increasing phenytoin toxicity.
+158|132|MODERATE|Omeprazole inhibits CYP2C19, increasing phenytoin levels.
+160|195|MAJOR|Gabapentin + Oxycodone causes additive CNS and respiratory depression.
+160|196|MAJOR|Gabapentin + Morphine increases risk of fatal respiratory depression.
+161|195|MAJOR|Pregabalin + Oxycodone causes additive CNS and respiratory depression.
+162|173|MAJOR|Clarithromycin inhibits CYP3A4, causing profound alprazolam sedation.
+162|182|MAJOR|Itraconazole inhibits CYP3A4, markedly increasing alprazolam levels.
+162|195|MAJOR|Alprazolam + Oxycodone carries FDA boxed warning for fatal respiratory depression.
+163|195|MAJOR|Lorazepam + Oxycodone causes severe CNS and respiratory depression.
+163|196|MAJOR|Lorazepam + Morphine increases risk of fatal respiratory depression.
+164|195|MAJOR|Diazepam + Oxycodone causes profound sedation and respiratory depression.
+165|195|MAJOR|Zolpidem + Oxycodone increases risk of respiratory depression and overdose.
+174|199|MAJOR|Ciprofloxacin potently inhibits CYP1A2, increasing tizanidine levels 10-fold and causing severe hypotension (contraindicated).
+174|176|MINOR|Ciprofloxacin + Doxycycline: no major interaction, though monitor GI tolerance.
+177|190|MAJOR|TMP/SMX + Methotrexate causes additive folate antagonism and severe pancytopenia.
+178|154|MODERATE|Metronidazole decreases renal lithium clearance, risking lithium toxicity.
+183|193|MAJOR|Rifampin strongly induces CYP3A4, causing subtherapeutic tacrolimus and transplant rejection.
+183|192|MAJOR|Rifampin induces CYP3A4, markedly reducing cyclosporine levels and risking graft rejection.
+190|132|MAJOR|Omeprazole inhibits renal elimination of high-dose methotrexate, risking severe toxicity.
+190|133|MODERATE|Pantoprazole may delay methotrexate clearance at high doses.
+195|197|MAJOR|Naloxone rapidly reverses oxycodone analgesia and precipitates acute opioid withdrawal.
+196|197|MAJOR|Naloxone precipitates acute withdrawal in morphine-dependent patients.
+0|13|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+0|14|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+0|15|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+0|16|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+0|17|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+0|26|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+0|27|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+0|28|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+0|100|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+0|101|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+0|144|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+0|145|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+0|146|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+0|147|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+0|148|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+0|149|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+0|154|MAJOR|NSAIDs reduce renal prostaglandin-mediated lithium clearance, risking lithium toxicity.
+0|190|MAJOR|NSAIDs decrease renal methotrexate excretion, increasing risk of bone marrow suppression.
+0|126|MODERATE|Concurrent NSAID and corticosteroid therapy increases risk of peptic ulceration and GI bleeding.
+0|127|MODERATE|Concurrent NSAID and dexamethasone therapy increases GI mucosal ulceration risk.
+2|7|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+2|8|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+2|9|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+2|10|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+2|11|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+2|13|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+2|14|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+2|16|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+2|17|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+2|26|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+2|27|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+2|100|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+2|101|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+2|144|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+2|145|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+2|146|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+2|147|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+2|148|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+2|149|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+2|154|MAJOR|NSAIDs reduce renal prostaglandin-mediated lithium clearance, risking lithium toxicity.
+2|190|MAJOR|NSAIDs decrease renal methotrexate excretion, increasing risk of bone marrow suppression.
+2|126|MODERATE|Concurrent NSAID and corticosteroid therapy increases risk of peptic ulceration and GI bleeding.
+2|127|MODERATE|Concurrent NSAID and dexamethasone therapy increases GI mucosal ulceration risk.
+3|7|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+3|8|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+3|9|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+3|10|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+3|11|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+3|13|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+3|14|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+3|15|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+3|16|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+3|17|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+3|26|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+3|27|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+3|100|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+3|101|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+3|144|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+3|145|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+3|146|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+3|147|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+3|148|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+3|149|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+3|154|MAJOR|NSAIDs reduce renal prostaglandin-mediated lithium clearance, risking lithium toxicity.
+3|190|MAJOR|NSAIDs decrease renal methotrexate excretion, increasing risk of bone marrow suppression.
+3|126|MODERATE|Concurrent NSAID and corticosteroid therapy increases risk of peptic ulceration and GI bleeding.
+3|127|MODERATE|Concurrent NSAID and dexamethasone therapy increases GI mucosal ulceration risk.
+4|7|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+4|8|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+4|9|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+4|10|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+4|11|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+4|13|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+4|14|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+4|15|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+4|16|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+4|17|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+4|26|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+4|27|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+4|28|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+4|100|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+4|101|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+4|144|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+4|145|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+4|146|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+4|147|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+4|148|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+4|149|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+4|154|MAJOR|NSAIDs reduce renal prostaglandin-mediated lithium clearance, risking lithium toxicity.
+4|190|MAJOR|NSAIDs decrease renal methotrexate excretion, increasing risk of bone marrow suppression.
+4|126|MODERATE|Concurrent NSAID and corticosteroid therapy increases risk of peptic ulceration and GI bleeding.
+4|127|MODERATE|Concurrent NSAID and dexamethasone therapy increases GI mucosal ulceration risk.
+5|7|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+5|8|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+5|9|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+5|10|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+5|11|MAJOR|Additive antiplatelet/GI mucosal injury with anticoagulation increases major GI bleeding risk.
+5|12|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+5|13|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+5|14|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+5|15|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+5|16|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+5|17|MODERATE|NSAIDs reduce renal prostaglandins, blunting antihypertensive effect and increasing acute kidney injury risk.
+5|26|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+5|27|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+5|28|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+5|100|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+5|101|MODERATE|NSAIDs attenuate diuretic natriuresis and increase risk of nephrotoxicity.
+5|144|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+5|145|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+5|146|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+5|147|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+5|148|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+5|149|MODERATE|Combined inhibition of platelet serotonin uptake and COX increases upper GI bleeding risk.
+5|154|MAJOR|NSAIDs reduce renal prostaglandin-mediated lithium clearance, risking lithium toxicity.
+5|190|MAJOR|NSAIDs decrease renal methotrexate excretion, increasing risk of bone marrow suppression.
+5|126|MODERATE|Concurrent NSAID and corticosteroid therapy increases risk of peptic ulceration and GI bleeding.
+5|127|MODERATE|Concurrent NSAID and dexamethasone therapy increases GI mucosal ulceration risk.
+144|195|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+144|196|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+145|195|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+145|196|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+145|152|MODERATE|Combined serotonergic agents increase risk of serotonin syndrome and sedation.
+145|169|MODERATE|Concomitant SSRI/SNRI and triptan may increase risk of serotonin syndrome.
+146|194|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+146|195|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+146|196|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+146|152|MODERATE|Combined serotonergic agents increase risk of serotonin syndrome and sedation.
+146|169|MODERATE|Concomitant SSRI/SNRI and triptan may increase risk of serotonin syndrome.
+147|194|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+147|195|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+147|196|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+147|152|MODERATE|Combined serotonergic agents increase risk of serotonin syndrome and sedation.
+147|169|MODERATE|Concomitant SSRI/SNRI and triptan may increase risk of serotonin syndrome.
+148|194|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+148|195|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+148|196|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+148|152|MODERATE|Combined serotonergic agents increase risk of serotonin syndrome and sedation.
+148|169|MODERATE|Concomitant SSRI/SNRI and triptan may increase risk of serotonin syndrome.
+149|194|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+149|195|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+149|196|MODERATE|Additive serotonergic activity increases risk of serotonin syndrome.
+149|152|MODERATE|Combined serotonergic agents increase risk of serotonin syndrome and sedation.
+149|169|MODERATE|Concomitant SSRI/SNRI and triptan may increase risk of serotonin syndrome.
+194|162|MAJOR|Concurrent opioid and sedative-hypnotic use causes profound CNS and respiratory depression.
+194|163|MAJOR|Concurrent opioid and sedative-hypnotic use causes profound CNS and respiratory depression.
+194|164|MAJOR|Concurrent opioid and sedative-hypnotic use causes profound CNS and respiratory depression.
+194|165|MAJOR|Concurrent opioid and sedative-hypnotic use causes profound CNS and respiratory depression.
+194|198|MODERATE|Additive CNS depression and sedation; monitor respiratory status.
+194|199|MODERATE|Additive CNS depression and hypotension.
+194|143|MODERATE|Additive CNS depression and anticholinergic effects.
+195|198|MODERATE|Additive CNS depression and sedation; monitor respiratory status.
+195|199|MODERATE|Additive CNS depression and hypotension.
+195|143|MODERATE|Additive CNS depression and anticholinergic effects.
+196|162|MAJOR|Concurrent opioid and sedative-hypnotic use causes profound CNS and respiratory depression.
+196|164|MAJOR|Concurrent opioid and sedative-hypnotic use causes profound CNS and respiratory depression.
+196|165|MAJOR|Concurrent opioid and sedative-hypnotic use causes profound CNS and respiratory depression.
+196|198|MODERATE|Additive CNS depression and sedation; monitor respiratory status.
+196|199|MODERATE|Additive CNS depression and hypotension.
+196|143|MODERATE|Additive CNS depression and anticholinergic effects.
+104|172|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+104|173|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+104|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+106|135|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+106|147|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+106|168|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+106|172|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+106|173|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+106|174|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+106|175|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+106|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+135|168|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+135|172|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+135|173|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+135|174|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+135|175|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+135|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+147|168|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+147|172|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+147|173|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+147|174|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+147|175|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+147|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+168|172|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+168|173|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+168|174|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+168|175|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+168|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+172|173|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+172|174|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+172|175|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+172|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+173|174|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+173|175|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+173|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+174|175|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+174|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+175|191|MAJOR|Additive QTc prolongation increases risk of Torsades de Pointes arrhythmia.
+20|164|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+20|165|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+20|193|MAJOR|CYP3A4/P-gp inhibition elevates tacrolimus levels, risking nephrotoxicity and neurotoxicity.
+20|192|MAJOR|CYP3A4/P-gp inhibition elevates cyclosporine levels, risking nephrotoxicity.
+21|110|MAJOR|CYP3A4 inhibition increases statin plasma levels and risk of myopathy/rhabdomyolysis.
+21|162|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+21|164|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+21|165|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+21|193|MAJOR|CYP3A4/P-gp inhibition elevates tacrolimus levels, risking nephrotoxicity and neurotoxicity.
+21|192|MAJOR|CYP3A4/P-gp inhibition elevates cyclosporine levels, risking nephrotoxicity.
+104|110|MAJOR|CYP3A4 inhibition increases statin plasma levels and risk of myopathy/rhabdomyolysis.
+104|162|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+104|164|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+104|165|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+104|193|MAJOR|CYP3A4/P-gp inhibition elevates tacrolimus levels, risking nephrotoxicity and neurotoxicity.
+104|192|MAJOR|CYP3A4/P-gp inhibition elevates cyclosporine levels, risking nephrotoxicity.
+173|164|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+173|165|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+173|193|MAJOR|CYP3A4/P-gp inhibition elevates tacrolimus levels, risking nephrotoxicity and neurotoxicity.
+173|192|MAJOR|CYP3A4/P-gp inhibition elevates cyclosporine levels, risking nephrotoxicity.
+181|110|MAJOR|CYP3A4 inhibition increases statin plasma levels and risk of myopathy/rhabdomyolysis.
+181|112|MAJOR|CYP3A4 inhibition increases statin plasma levels and risk of myopathy/rhabdomyolysis.
+181|162|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+181|164|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+181|165|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+181|193|MAJOR|CYP3A4/P-gp inhibition elevates tacrolimus levels, risking nephrotoxicity and neurotoxicity.
+181|192|MAJOR|CYP3A4/P-gp inhibition elevates cyclosporine levels, risking nephrotoxicity.
+182|164|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+182|165|MODERATE|CYP3A4 inhibition reduces sedative clearance, prolonging CNS depression.
+182|193|MAJOR|CYP3A4/P-gp inhibition elevates tacrolimus levels, risking nephrotoxicity and neurotoxicity.
+182|192|MAJOR|CYP3A4/P-gp inhibition elevates cyclosporine levels, risking nephrotoxicity.
+157|10|MAJOR|Enzyme/P-gp induction markedly reduces anticoagulant exposure and increases thrombosis risk.
+157|110|MODERATE|CYP3A4 induction reduces statin lipid-lowering efficacy.
+157|112|MODERATE|CYP3A4 induction reduces statin lipid-lowering efficacy.
+158|9|MAJOR|Enzyme/P-gp induction markedly reduces anticoagulant exposure and increases thrombosis risk.
+158|10|MAJOR|Enzyme/P-gp induction markedly reduces anticoagulant exposure and increases thrombosis risk.
+158|110|MODERATE|CYP3A4 induction reduces statin lipid-lowering efficacy.
+158|112|MODERATE|CYP3A4 induction reduces statin lipid-lowering efficacy.
+183|110|MODERATE|CYP3A4 induction reduces statin lipid-lowering efficacy.
+183|112|MODERATE|CYP3A4 induction reduces statin lipid-lowering efficacy.
+22|116|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+22|117|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+22|118|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+22|119|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+22|120|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+22|121|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+22|122|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+22|123|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+23|20|MAJOR|Additive negative chronotropic and inotropic effects increase risk of severe bradycardia and AV block.
+23|116|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+23|117|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+23|118|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+23|119|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+23|120|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+23|121|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+23|122|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+23|123|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+24|20|MAJOR|Additive negative chronotropic and inotropic effects increase risk of severe bradycardia and AV block.
+24|21|MAJOR|Additive negative chronotropic and inotropic effects increase risk of severe bradycardia and AV block.
+24|116|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+24|117|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+24|118|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+24|119|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+24|120|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+24|121|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+24|122|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+24|123|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+25|20|MAJOR|Additive negative chronotropic and inotropic effects increase risk of severe bradycardia and AV block.
+25|21|MAJOR|Additive negative chronotropic and inotropic effects increase risk of severe bradycardia and AV block.
+25|116|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+25|117|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+25|118|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+25|119|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+25|120|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+25|121|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+25|122|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+25|123|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+106|20|MAJOR|Additive negative chronotropic and inotropic effects increase risk of severe bradycardia and AV block.
+106|21|MAJOR|Additive negative chronotropic and inotropic effects increase risk of severe bradycardia and AV block.
+106|116|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+106|117|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+106|118|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+106|119|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+106|120|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+106|121|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+106|122|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+106|123|MODERATE|Beta-blockers may mask tachycardia warning signs of hypoglycemia and prolong recovery.
+187|18|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+187|19|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+187|107|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+187|108|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+187|109|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+187|186|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+199|18|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+199|19|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+199|107|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+199|108|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+199|109|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+199|186|MODERATE|Additive vasodilatory effects increase risk of orthostatic hypotension and syncope.
+174|127|MAJOR|Concomitant fluoroquinolone and corticosteroid therapy increases risk of tendonitis and tendon rupture.
+174|117|MODERATE|Fluoroquinolones can cause dysglycemia (hypoglycemia or hyperglycemia) with antidiabetic agents.
+174|118|MODERATE|Fluoroquinolones can cause dysglycemia (hypoglycemia or hyperglycemia) with antidiabetic agents.
+174|123|MODERATE|Fluoroquinolones can cause dysglycemia (hypoglycemia or hyperglycemia) with antidiabetic agents.
+175|127|MAJOR|Concomitant fluoroquinolone and corticosteroid therapy increases risk of tendonitis and tendon rupture.
+175|117|MODERATE|Fluoroquinolones can cause dysglycemia (hypoglycemia or hyperglycemia) with antidiabetic agents.
+175|118|MODERATE|Fluoroquinolones can cause dysglycemia (hypoglycemia or hyperglycemia) with antidiabetic agents.
+175|123|MODERATE|Fluoroquinolones can cause dysglycemia (hypoglycemia or hyperglycemia) with antidiabetic agents.
+12|26|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+12|27|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+12|28|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+13|101|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+13|177|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+13|26|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+13|27|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+13|28|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+14|101|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+14|177|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+14|26|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+14|27|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+14|28|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+15|101|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+15|26|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+15|27|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+15|28|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+16|101|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+16|177|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+16|26|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+16|27|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+16|28|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+17|100|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+17|101|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+17|177|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+17|26|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+17|27|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+17|28|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+102|100|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+102|101|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+102|177|MAJOR|Additive potassium retention increases risk of clinically significant hyperkalemia.
+102|26|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+102|27|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+102|28|MODERATE|Additive antihypertensive effect; monitor for first-dose hypotension and renal function.
+143|151|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|152|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|153|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|160|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|161|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|162|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|163|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|164|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+143|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|152|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|153|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|160|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|161|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|162|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|163|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|164|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+151|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|153|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|160|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|161|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|162|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|163|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|164|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+152|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|160|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|161|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|162|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|163|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|164|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+153|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|161|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|162|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|163|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|164|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+160|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+161|162|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+161|163|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+161|164|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+161|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+161|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+161|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+161|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+161|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+162|163|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+162|164|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+162|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+162|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+162|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+162|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+162|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+163|164|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+163|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+163|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+163|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+163|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+163|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+164|165|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+164|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+164|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+164|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+164|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+165|166|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+165|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+165|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+165|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+166|167|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+166|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+166|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+167|168|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+167|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+168|198|MODERATE|Additive CNS depression, sedation, and psychomotor impairment; avoid driving or hazardous tasks.
+141|143|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+141|153|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+141|166|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+141|189|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+141|198|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+143|189|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+153|189|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+166|189|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+189|198|MODERATE|Additive anticholinergic burden increases risk of dry mouth, urinary retention, constipation, and delirium.
+132|182|MODERATE|Gastric acid suppression or CYP2C19 inhibition may alter drug absorption or clearance.
+132|8|MODERATE|Gastric acid suppression or CYP2C19 inhibition may alter drug absorption or clearance.
+132|9|MODERATE|Gastric acid suppression or CYP2C19 inhibition may alter drug absorption or clearance.
+133|158|MODERATE|Gastric acid suppression or CYP2C19 inhibition may alter drug absorption or clearance.
+133|182|MODERATE|Gastric acid suppression or CYP2C19 inhibition may alter drug absorption or clearance.
+133|7|MODERATE|Gastric acid suppression or CYP2C19 inhibition may alter drug absorption or clearance.
+133|8|MODERATE|Gastric acid suppression or CYP2C19 inhibition may alter drug absorption or clearance.
+133|9|MODERATE|Gastric acid suppression or CYP2C19 inhibition may alter drug absorption or clearance.
+144|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+144|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+144|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+144|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+144|166|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+144|167|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+144|168|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+144|198|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+145|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+145|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+145|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+145|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+145|166|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+145|198|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+146|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+146|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+146|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+146|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+146|166|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+146|167|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+146|168|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+146|198|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+147|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+147|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+147|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+147|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+147|166|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+147|167|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+147|198|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+148|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+148|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+148|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+148|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+148|166|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+148|167|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+148|168|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+148|198|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+149|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+149|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+149|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+149|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+149|166|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+149|167|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+149|168|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+149|198|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+151|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+151|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+151|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+151|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+152|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+152|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+152|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+152|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+153|154|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+153|155|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+153|157|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+153|158|MODERATE|Combined serotonergic or CNS-active therapy; monitor for serotonin syndrome, sedation, or altered drug levels.
+192|0|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+192|2|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+192|3|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+192|4|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+192|5|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+192|180|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+192|177|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+192|174|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+192|175|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|0|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|2|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|3|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|4|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|5|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|180|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|177|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|174|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+193|175|MAJOR|Additive nephrotoxicity; monitor serum creatinine and calcineurin inhibitor trough levels closely.
+1|211|MAJOR|TMP-SMX potently inhibits CYP2C9 warfarin metabolism, markedly increasing INR and major bleeding risk.
+1|219|MAJOR|Voriconazole strongly inhibits CYP2C9, causing dangerous INR elevation.
+1|65|MAJOR|Erythromycin inhibits warfarin metabolism and increases bleeding risk.
+1|314|MAJOR|St. John's Wort induces CYP2C9/CYP3A4, reducing warfarin levels and risking thrombosis.
+1|126|MODERATE|Systemic corticosteroids can alter INR and increase GI bleeding risk with warfarin.
+1|266|MAJOR|Salicylate component adds antiplatelet effect and increases GI bleeding risk.
+8|314|MAJOR|St. John's Wort induces CYP3A4/P-gp, decreasing apixaban levels.
+8|223|MAJOR|Ritonavir strongly inhibits CYP3A4/P-gp, markedly increasing apixaban bleeding risk.
+9|223|MAJOR|Ritonavir increases rivaroxaban exposure, elevating major bleeding risk.
+0|290|MAJOR|Concurrent ketorolac and aspirin markedly increases GI ulceration, perforation, and bleeding.
+0|289|MODERATE|Additive GI mucosal toxicity and bleeding risk.
+0|291|MODERATE|Increased risk of GI bleeding and reduced aspirin cardioprotection.
+2|290|MAJOR|Duplicate NSAID therapy with high risk of GI bleeding and acute kidney injury.
+12|307|MODERATE|ACE inhibitors reduce aldosterone; potassium supplementation increases hyperkalemia risk.
+12|251|MAJOR|Contraindicated within 36 hours due to high risk of life-threatening angioedema.
+13|251|MAJOR|Contraindicated within 36 hours due to angioedema risk.
+103|173|MAJOR|Clarithromycin inhibits P-gp and gut flora, increasing digoxin levels.
+103|182|MAJOR|Itraconazole inhibits P-gp, elevating serum digoxin.
+100|103|MODERATE|Spironolactone reduces renal digoxin clearance and interferes with some assays.
+104|210|MAJOR|High risk of QT prolongation and torsades de pointes.
+104|229|MAJOR|Risk of severe symptomatic bradycardia.
+42|109|MAJOR|Contraindicated; severe hypotension.
+42|108|MAJOR|Contraindicated; severe hypotension.
+42|187|MODERATE|Additive orthostatic hypotension risk.
+199|230|MAJOR|Contraindicated; fluvoxamine potently inhibits CYP1A2, increasing tizanidine AUC >30-fold.
+146|214|MAJOR|Linezolid has MAOI activity; high risk of serotonin syndrome.
+144|214|MAJOR|High risk of serotonin syndrome.
+145|214|MAJOR|High risk of serotonin syndrome; fluoxetine has a long half-life.
+146|314|MAJOR|Additive serotonergic effect; risk of serotonin syndrome.
+144|314|MAJOR|Risk of serotonin syndrome.
+153|194|MAJOR|Increased risk of serotonin syndrome and seizures.
+27|154|MAJOR|Thiazide-like diuretics significantly elevate serum lithium.
+155|207|MAJOR|Carbapenems rapidly reduce valproate levels by 60-90%, risking breakthrough seizures.
+155|208|MAJOR|Carbapenems markedly lower serum valproic acid.
+157|176|MODERATE|Carbamazepine accelerates doxycycline metabolism.
+157|219|MAJOR|Contraindicated; carbamazepine dramatically lowers voriconazole levels.
+158|219|MAJOR|Bidirectional CYP2C9/2C19 interaction; phenytoin lowers voriconazole and voriconazole raises phenytoin.
+162|223|MAJOR|Ritonavir inhibits CYP3A4, markedly increasing alprazolam CNS depression.
+240|293|MAJOR|Life-threatening respiratory depression.
+161|196|MODERATE|Additive CNS and respiratory depression.
+161|292|MODERATE|Increased risk of respiratory depression and somnolence.
+24|255|MODERATE|Beta-blockers may mask hypoglycemia symptoms and delay recovery.
+124|309|MODERATE|Calcium binds levothyroxine in the GI tract; separate by at least 4 hours.
+124|304|MODERATE|Iron chelates levothyroxine, reducing absorption; separate by 4 hours.
+124|265|MODERATE|Sucralfate binds levothyroxine in the gut; separate administration.
+176|309|MODERATE|Divalent cations chelate tetracyclines; separate by 2-4 hours.
+176|304|MODERATE|Iron impairs doxycycline absorption; separate doses.
+176|308|MODERATE|Magnesium chelates doxycycline, reducing bioavailability.
+176|312|MAJOR|Contraindicated; additive risk of pseudotumor cerebri (idiopathic intracranial hypertension).
+209|312|MAJOR|Contraindicated; risk of pseudotumor cerebri.
+175|309|MODERATE|Calcium reduces fluoroquinolone absorption; separate by 2 hours.
+175|304|MODERATE|Iron chelates levofloxacin, reducing antibiotic efficacy.
+129|301|MAJOR|Allopurinol inhibits xanthine oxidase, blocking azathioprine metabolism and causing severe myelosuppression.
+131|301|MAJOR|Contraindicated; febuxostat causes life-threatening azathioprine bone marrow toxicity.
+130|223|MAJOR|Contraindicated in renal/hepatic impairment; severe colchicine toxicity.
+192|314|MAJOR|St. John's Wort induces CYP3A4/P-gp, lowering cyclosporine and risking transplant rejection.
+193|219|MAJOR|Voriconazole potently inhibits CYP3A4; reduce tacrolimus dose substantially.
+193|223|MAJOR|Ritonavir causes massive tacrolimus accumulation and acute nephrotoxicity.
+190|211|MAJOR|Additive folate antagonism and reduced renal clearance risk severe pancytopenia.
+112|223|MAJOR|Contraindicated; ritonavir markedly elevates simvastatin levels.
+110|223|MODERATE|Ritonavir increases atorvastatin levels; consider temporary hold or dose reduction.
+145|283|MODERATE|Fluoxetine inhibits CYP2D6 and adds serotonergic risk.
+214|283|MAJOR|Risk of serotonin syndrome.
+24|299|MODERATE|Propranolol increases rizatriptan AUC by ~70%; reduce rizatriptan dose to 5 mg.
+136|168|MAJOR|Additive dopamine D2 blockade increases extrapyramidal symptoms and tardive dyskinesia.
+136|167|MODERATE|Additive risk of extrapyramidal symptoms.
+138|311|MODERATE|Systemic absorption of ophthalmic timolol may blunt beta-2 agonist response.
+128|309|MODERATE|Calcium impairs bisphosphonate absorption; separate by at least 30-60 minutes.
+128|308|MODERATE|Polyvalent cations reduce alendronate absorption.
+176|266|MODERATE|Bismuth subsalicylate reduces GI absorption of tetracyclines.
+1|273|MODERATE|Cholestyramine binds warfarin in the gut; separate by 4-6 hours.
+124|273|MODERATE|Cholestyramine impairs levothyroxine absorption; separate by 4-6 hours.
+103|273|MODERATE|Cholestyramine reduces digoxin absorption.
